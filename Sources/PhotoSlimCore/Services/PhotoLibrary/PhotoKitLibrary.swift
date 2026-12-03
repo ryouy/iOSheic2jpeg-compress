@@ -2,6 +2,7 @@
 import Foundation
 import Photos
 import CoreLocation
+import AVFoundation
 import UniformTypeIdentifiers
 
 #if canImport(UIKit)
@@ -184,6 +185,21 @@ public final class PhotoKitLibrary: NSObject, PhotoLibraryProviding, PHPhotoLibr
                 #else
                 cont.resume(returning: image?.cgImage(forProposedRect: nil, context: nil, hints: nil))
                 #endif
+            }
+        }
+    }
+
+    public func previewVideo(id: String) async -> AVAsset? {
+        guard let asset = PHAsset.fetchAssets(withLocalIdentifiers: [id], options: nil).firstObject else { return nil }
+        let opts = PHVideoRequestOptions()
+        opts.isNetworkAccessAllowed = false
+        opts.deliveryMode = .automatic
+        return await withCheckedContinuation { (cont: CheckedContinuation<AVAsset?, Never>) in
+            var resumed = false
+            PHImageManager.default().requestAVAsset(forVideo: asset, options: opts) { av, _, _ in
+                if resumed { return }
+                resumed = true
+                cont.resume(returning: av)
             }
         }
     }

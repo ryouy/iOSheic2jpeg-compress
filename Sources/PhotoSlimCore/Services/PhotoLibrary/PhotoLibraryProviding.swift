@@ -1,6 +1,7 @@
 import Foundation
 import CoreGraphics
 import CoreLocation
+import AVFoundation
 
 public enum AuthorizationState: String, Sendable {
     case notDetermined, denied, restricted, limited, authorized
@@ -116,4 +117,10 @@ public protocol PhotoLibraryProviding: Sendable {
     /// 保存済みアセットの実ファイルを一時領域へ書き出して再検証に使う
     func exportSaved(id: String, to directory: URL) async throws -> ExportedFile
     func deleteAssets(ids: [String]) async -> DeletionOutcome
+    /// 動画の再生用アセット(ネットワーク不使用。iCloudのみ等で取得できなければnil)
+    func previewVideo(id: String) async -> AVAsset?
+}
+
+public extension PhotoLibraryProviding {
+    func previewVideo(id: String) async -> AVAsset? { nil }
 }

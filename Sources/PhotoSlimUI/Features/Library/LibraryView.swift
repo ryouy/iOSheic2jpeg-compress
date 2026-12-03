@@ -40,20 +40,14 @@ struct LibraryView: View {
         VStack(spacing: 0) {
             if vm.authorization == .limited { LimitedBanner() }
             Picker(loc("library.type"), selection: Binding(get: { vm.query.type }, set: { vm.query.type = $0 })) {
-                Text(loc("type.all")).tag(LibraryTypeFilter.all)
                 Text(loc("type.photos")).tag(LibraryTypeFilter.photos)
                 Text(loc("type.videos")).tag(LibraryTypeFilter.videos)
+                Text(loc("type.all")).tag(LibraryTypeFilter.all)
             }
-            .pickerStyle(.segmented).padding(.horizontal).padding(.vertical, 8)
-            SummaryHeader(vm: vm)
-            Divider()
-            if vm.visibleIDs.isEmpty {
-                emptyState
-            } else {
-                grid
-            }
+            .pickerStyle(.segmented).padding(.horizontal).padding(.bottom, 6)
+            if vm.visibleIDs.isEmpty { emptyState } else { grid }
         }
-        .safeAreaInset(edge: .bottom) { if !vm.visibleIDs.isEmpty { actionBar } }
+        .safeAreaInset(edge: .bottom, spacing: 0) { if vm.isSelecting { selectionBar } }
     }
 
     private var emptyState: some View {
@@ -67,9 +61,10 @@ struct LibraryView: View {
         }.frame(maxWidth: .infinity)
     }
 
+    /// 純正の写真アプリに倣い、1pt間隔の正方形グリッド。件数・容量は末尾に1行で表示(高さ固定で再計測時にずれない)。
     private var grid: some View {
         GeometryReader { geo in
-            let spacing: CGFloat = 2
+            let spacing: CGFloat = 1
             let side = floor((geo.size.width - spacing * 2) / 3)
             ScrollView {
                 LazyVGrid(columns: Array(repeating: GridItem(.fixed(side), spacing: spacing), count: 3), spacing: spacing) {
@@ -81,33 +76,29 @@ struct LibraryView: View {
                             }
                     }
                 }
+                SummaryFooter(vm: vm)
             }
         }
     }
 
-    // MARK: 下部固定アクション
+    // MARK: 選択バー(選択モード中のみ。何件が対象かを常に表示する)
 
-    private var actionBar: some View {
-        let count = vm.isSelecting ? vm.selection.count : vm.visibleIDs.count
-        return VStack(spacing: 6) {
-            Divider()
+    private var selectionBar: some View {
+        HStack {
+            Text(vm.selection.isEmpty ? loc("select.none") : loc("select.count", vm.selection.count))
+                .font(.subheadline).foregroundStyle(.secondary).monospacedDigit()
+            Spacer()
             Button {
                 Task {
-                    pendingTargets = await vm.targets(all: !vm.isSelecting)
+                    // 押した瞬間の選択をそのまま対象にする
+                    pendingTargets = await vm.targets(all: false)
                     showSettingsSheet = !pendingTargets.isEmpty
                 }
-            } label: {
-                Text(vm.isSelecting ? loc("action.processSelected", count) : loc("action.processAll", count))
-                    .frame(maxWidth: .infinity).padding(.vertical, 6)
-            }
+            } label: { Text(loc("action.compress")).fontWeight(.semibold).padding(.horizontal, 8) }
             .buttonStyle(.borderedProminent)
-            .disabled(count == 0 || env.coordinator.isRunning)
-            .padding(.horizontal)
-            if !vm.isSelecting, vm.filters.isActive || vm.query.albumID != nil {
-                Text(loc("action.scopeNote")).font(.caption2).foregroundStyle(.secondary)
-            }
+            .disabled(vm.selection.isEmpty || env.coordinator.isRunning)
         }
-        .padding(.bottom, 4)
+        .padding(.horizontal).padding(.vertical, 10)
         .background(.bar)
     }
 
@@ -182,28 +173,18 @@ struct LibraryView: View {
 
 // MARK: - 部品
 
-private struct SummaryHeader: View {
+private struct SummaryFooter: View {
     @ObservedObject var vm: LibraryViewModel
     var body: some View {
         let s = vm.summary
-        VStack(alignment: .leading, spacing: 2) {
-            HStack {
-                Text(loc("summary.count", s.total)).font(.subheadline.weight(.semibold))
-                Spacer()
-                if vm.isMeasuring { ProgressView().controlSize(.small); Text("\(vm.measureProgress)").font(.caption).monospacedDigit() }
-                else if vm.isIndexing { ProgressView().controlSize(.small) }
-            }
-            // 全件の容量が確定していない場合は「確認済み」「計測中」と明示
-            Text(s.unmeasured == 0 ? loc("summary.allMeasured", bytesText(s.measuredBytes))
-                 : loc("summary.partial", bytesText(s.measuredBytes), s.measured, s.unmeasured))
-                .font(.caption).foregroundStyle(.secondary)
-            if vm.isIndexing {
-                Text(loc("summary.indexing", vm.indexedCount, vm.allIDs.count)).font(.caption2).foregroundStyle(.secondary)
-            }
-            if let f = vm.filterSummary { Text(loc("summary.filter", f)).font(.caption2).foregroundStyle(.tint) }
+        HStack(spacing: 6) {
+            Text(s.unmeasured == 0 ? loc("summary.compact", s.total, bytesText(s.measuredBytes))
+                 : loc("summary.compactPartial", s.total, bytesText(s.measuredBytes)))
+                .lineLimit(1)
+            ProgressView().controlSize(.mini).opacity(vm.isIndexing || vm.isMeasuring ? 1 : 0)   // 場所を常に確保
         }
-        .padding(.horizontal).padding(.bottom, 6)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .font(.footnote).foregroundStyle(.secondary).monospacedDigit()
+        .frame(maxWidth: .infinity, minHeight: 44)
         .accessibilityElement(children: .combine)
     }
 }
@@ -216,52 +197,50 @@ private struct AssetCell: View {
     let selected: Bool
 
     var body: some View {
-        ZStack(alignment: .bottom) {
+        ZStack {
             ThumbnailView(id: id, side: side)
-            HStack(spacing: 3) {
-                Text(label).font(.system(size: 10, weight: .semibold)).monospacedDigit()
+            if selected { Color.accentColor.opacity(0.25) }
+            // 左下: 容量 / 右下: 動画の長さ(純正の写真アプリ風に影付きの文字のみ)
+            VStack {
                 Spacer(minLength: 0)
-                if let d = asset?.duration, asset?.kind == .video { Text(durationText(d)).font(.system(size: 10, weight: .semibold)).monospacedDigit() }
+                HStack(alignment: .bottom) {
+                    if let b = asset?.byteSize { Text(ByteUnit.format(b)).font(.system(size: 10, weight: .semibold)).monospacedDigit() }
+                    Spacer(minLength: 0)
+                    if let d = asset?.duration, asset?.kind == .video {
+                        HStack(spacing: 2) { Image(systemName: "video.fill"); Text(durationText(d)).monospacedDigit() }
+                            .font(.system(size: 10, weight: .semibold))
+                    }
+                }
+                .foregroundStyle(.white).shadow(color: .black.opacity(0.7), radius: 2)
+                .padding(4)
             }
-            .foregroundStyle(.white).padding(.horizontal, 4).padding(.vertical, 2)
-            .frame(maxWidth: .infinity)
-            .background(LinearGradientShadow())
             if let a = asset, !a.isProcessable {
-                Image(systemName: "exclamationmark.triangle.fill").font(.caption2).foregroundStyle(.yellow)
+                Image(systemName: "exclamationmark.triangle.fill").font(.caption2).foregroundStyle(.yellow).shadow(radius: 1)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading).padding(4)
             }
             if selecting {
-                Image(systemName: selected ? "checkmark.circle.fill" : "circle")
-                    .font(.title3).foregroundStyle(selected ? Color.accentColor : .white)
-                    .shadow(radius: 2)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing).padding(6)
+                ZStack {
+                    if selected { Circle().fill(Color.accentColor) }
+                    Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                        .foregroundStyle(.white)
+                }
+                .font(.title3).shadow(radius: 2)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing).padding(6)
             }
         }
         .frame(width: side, height: side)
+        .clipped()
         .contentShape(Rectangle())
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(a11y)
         .accessibilityAddTraits(selected ? [.isButton, .isSelected] : .isButton)
     }
 
-    /// 判明済みの形式・容量。未知は「—」
-    private var label: String {
-        guard let a = asset else { return "—" }
-        let fmt: String
-        if a.kind == .video { fmt = (a.container ?? "VIDEO").uppercased() }
-        else { fmt = (a.photoFormat?.rawValue ?? "?").uppercased() }
-        return "\(fmt) \(bytesText(a.byteSize))"
-    }
-
     private var a11y: String {
         guard let a = asset else { return loc("a11y.loading") }
         let kind = a.kind == .video ? loc("type.videos") : loc("type.photos")
-        return "\(kind), \(label)" + (a.isProcessable ? "" : ", " + (a.exclusionReason?.localizedReason ?? ""))
+        return "\(kind), \(bytesText(a.byteSize))" + (a.isProcessable ? "" : ", " + (a.exclusionReason?.localizedReason ?? ""))
     }
-}
-
-private struct LinearGradientShadow: View {
-    var body: some View { Color.black.opacity(0.45) }   // 装飾的グラデーションは避け単色で可読性のみ確保
 }
 
 func durationText(_ d: TimeInterval) -> String {

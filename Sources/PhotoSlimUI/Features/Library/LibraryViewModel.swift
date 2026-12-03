@@ -17,7 +17,8 @@ final class LibraryViewModel: ObservableObject {
     @Published private(set) var visibleIDs: [String] = []
     @Published private(set) var assets: [String: MediaAsset] = [:]
     @Published private(set) var albums: [AlbumInfo] = []
-    @Published var query = LibraryQuery() { didSet { if oldValue != query { Task { await reload() } } } }
+    // 既定は写真(純正の写真アプリに合わせる)
+    @Published var query = LibraryQuery(type: .photos) { didSet { if oldValue != query { Task { await reload() } } } }
     @Published var filters = LibraryFilters() { didSet { if oldValue != filters { applyFilters() } } }
     @Published var isSelecting = false
     @Published var selection: Set<String> = []

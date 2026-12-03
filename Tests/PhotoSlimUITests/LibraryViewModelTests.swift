@@ -61,6 +61,18 @@ struct LibraryViewModelTests {
         #expect(t.count == 834 && t.allSatisfy { $0.photoFormat == .heic })
     }
 
+    @Test func defaultsToPhotosAndProcessesExactlySelection() async {
+        let lib = ListLibrary(count: 30)
+        let vm = LibraryViewModel(env: env(lib))
+        #expect(vm.query.type == .photos)
+        await vm.reload(); await waitIndexed(vm)
+        vm.isSelecting = true
+        vm.toggle("id3"); vm.toggle("id7"); vm.toggle("id9"); vm.toggle("id7")   // id7は解除
+        await vm.reload(); await waitIndexed(vm)                                  // 再読込でも選択は保持
+        let t = await vm.targets(all: false)
+        #expect(Set(t.map(\.localIdentifier)) == ["id3", "id9"])
+    }
+
     @Test func limitedAccessOnlyShowsPermittedItems() async {   // T12(ロジック部分のみ)
         let lib = ListLibrary(auth: .limited, count: 7)
         let vm = LibraryViewModel(env: env(lib))

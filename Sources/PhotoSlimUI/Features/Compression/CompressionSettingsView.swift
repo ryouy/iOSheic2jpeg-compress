@@ -138,23 +138,10 @@ struct BasicSettingsSection: View {
                 Text(loc("mode.convertNote")).font(.footnote).foregroundStyle(.secondary)
             }
 
-            if hasPhotos {
-                // HDR写真の扱い: 処理前に簡潔に表示し、設定から対象外にできる
-                Toggle(isOn: $s.photo.allowDroppingHDRGainMap) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(loc("hdr.toggle"))
-                        Text(s.photo.allowDroppingHDRGainMap ? loc("hdr.noticeOn") : loc("hdr.noticeOff"))
-                            .font(.caption).foregroundStyle(.secondary)
-                    }
-                }
-            }
-            Toggle(isOn: $s.saveToLibrary) {
-                VStack(alignment: .leading, spacing: 2) {
-                    Label(loc("save.toLibrary"), systemImage: "photo.badge.plus")
-                    Text(s.saveToLibrary ? loc("save.noteLibrary") : loc("save.noteShareOnly")).font(.caption).foregroundStyle(.secondary)
-                }
-            }
-        } header: { Text(loc("section.method")) } footer: { Text(loc("method.footer")) }
+            Toggle(loc("save.toLibrary"), isOn: $s.saveToLibrary)
+        } header: { Text(loc("section.method")) } footer: {
+            if !s.saveToLibrary { Text(loc("save.noteShareOnly")) }
+        }
     }
 }
 
@@ -178,7 +165,15 @@ struct AdvancedSettingsSections: View {
                     Text("2048 px").tag(PhotoResolutionPolicy.maxLongEdge(2048))
                     Text("1600 px").tag(PhotoResolutionPolicy.maxLongEdge(1600))
                 }
-            } header: { Text(loc("section.photo")) } footer: { Text(loc("photo.footer")) }
+                // HDR写真: 既定はSDRとして処理。オフにするとHDR写真は対象外
+                Toggle(isOn: $s.photo.allowDroppingHDRGainMap) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(loc("hdr.toggle"))
+                        Text(s.photo.allowDroppingHDRGainMap ? loc("hdr.noticeOn") : loc("hdr.noticeOff"))
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            } header: { Text(loc("section.photo")) }
         }
         if hasVideos {
             Section {
@@ -207,14 +202,14 @@ struct AdvancedSettingsSections: View {
                 Toggle(loc("video.keepAudio"), isOn: $s.video.keepAudio)
                 Toggle(loc("video.autoDownscale"), isOn: $s.video.allowAutoDownscale)
                 Toggle(loc("video.allowFpsReduction"), isOn: $s.video.allowFrameRateReduction)
-            } header: { Text(loc("section.video")) } footer: { Text(loc("video.footer")) }
+            } header: { Text(loc("section.video")) }
         }
         Section {
             Toggle(loc("common.keepLocation"), isOn: $s.keepLocation)
             Toggle(loc("common.keepDate"), isOn: $s.keepCreationDate)
             Toggle(loc("common.icloud"), isOn: $s.allowICloudDownload)
             Toggle(loc("common.skipProcessed"), isOn: $s.skipAlreadyProcessed)
-        } header: { Text(loc("section.common")) } footer: { Text(loc("common.footer")) }
+        } header: { Text(loc("section.common")) }
     }
 
     private enum VideoAutoChoice: Hashable { case auto, high, standard, light }
@@ -277,12 +272,12 @@ struct CompressionSettingsSheet: View {
         && { if case .targetSize(let b) = settings.video.mode { return b > 0 } else { return true } }()
     }
 
-    /// 実行前: 対象件数・処理方法・画質低下・iCloud要否・除外・推定削減(計測可能な場合)
+    /// 実行前: 対象件数・除外・推定削減だけを簡潔に表示
     private var summarySection: some View {
         Section {
-            LabeledContent(loc("sheet.count")) { Text(loc("sheet.countValue", photos.count, videos.count)) }
+            LabeledContent(loc("sheet.target")) { Text(loc("sheet.countValue", photos.count, videos.count)) }
             if !excluded.isEmpty {
-                DisclosureGroup(loc("sheet.excluded", excluded.count)) {
+                DisclosureGroup(loc("sheet.excludedShort", excluded.count)) {
                     ForEach(Array(Dictionary(grouping: excluded, by: { $0.exclusionReason ?? .unknown }).sorted { $0.key.rawValue < $1.key.rawValue }), id: \.key) { k, v in
                         Text("\(k.localizedReason) × \(v.count)").font(.footnote)
                     }
@@ -290,13 +285,8 @@ struct CompressionSettingsSheet: View {
             }
             if let est = estimatedPhotoSavings {
                 LabeledContent(loc("sheet.estimate")) { Text("≈ " + bytesText(est)).foregroundStyle(.secondary) }
-                Text(loc("sheet.estimateNote")).font(.caption).foregroundStyle(.secondary)
             }
-            if settings.unifiedMode != .convertOnly { Label(loc("sheet.quality"), systemImage: "slider.horizontal.3").font(.footnote) }
-            if settings.allowICloudDownload == false { Label(loc("sheet.icloudOff"), systemImage: "icloud.slash").font(.footnote) }
-            else { Label(loc("sheet.icloudOn"), systemImage: "icloud.and.arrow.down").font(.footnote) }
-            if settings.saveToLibrary { Label(loc("sheet.keepOriginals"), systemImage: "tray.full").font(.footnote) }
-        } header: { Text(loc("sheet.summary")) }
+        }
     }
 
     /// 容量指定の写真のみ・容量既知の項目の上限見積り(推定)。実測値とは別物として表示する。

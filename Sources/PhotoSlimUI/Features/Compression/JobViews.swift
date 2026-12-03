@@ -36,35 +36,30 @@ private struct ProgressContent: View {
         let p = coordinator.progress
         let total = job.results.count
         let done = p?.completed ?? job.results.filter { $0.state.isTerminal }.count
-        List {
-            Section {
-                ProgressView(value: Double(done), total: Double(max(total, 1)))
-                    .accessibilityValue(loc("progress.count", done, total))
-                HStack {
-                    Text(loc("progress.count", done, total)).font(.title3.weight(.semibold)).monospacedDigit()
-                    Spacer()
-                    if let r = coordinator.estimatedRemaining { Text(loc("progress.remaining", Int(r.rounded(.up)))).font(.footnote).foregroundStyle(.secondary) }
-                }
-                if let w = p?.waitingReason {
-                    Label(loc("wait.\(w)"), systemImage: "thermometer.medium").font(.footnote).foregroundStyle(.orange)
-                }
-                if let idx = p?.currentIndex, idx < job.results.count {
-                    let r = job.results[idx]
-                    LabeledContent(loc("progress.current")) { Text("\(idx + 1)/\(total)") }
-                    LabeledContent(loc("progress.stage")) { Text(stageName(r.state)).foregroundStyle(.secondary) }
-                    if r.attempts > 1 { Text(loc("progress.attempt", r.attempts)).font(.caption).foregroundStyle(.secondary) }
-                }
+        VStack(spacing: 16) {
+            Spacer()
+            Text(loc("progress.count", done, total)).font(.system(size: 44, weight: .semibold, design: .rounded)).monospacedDigit()
+            ProgressView(value: Double(done), total: Double(max(total, 1)))
+                .accessibilityValue(loc("progress.count", done, total))
+                .padding(.horizontal, 32)
+            // 段階表示は高さ固定の1行(切り替わっても画面がずれない)
+            Group {
+                if let w = p?.waitingReason { Label(loc("wait.\(w)"), systemImage: "thermometer.medium").foregroundStyle(.orange) }
+                else if let idx = p?.currentIndex, idx < job.results.count { Text(stageName(job.results[idx].state)) }
+                else { Text(" ") }
             }
-            Section {
-                counter(loc("count.succeeded"), p?.succeeded ?? 0)
-                counter(loc("count.skipped"), p?.skipped ?? 0)
-                counter(loc("count.unreached"), p?.unreached ?? 0)
-                counter(loc("count.failed"), p?.failed ?? 0)
+            .font(.subheadline).foregroundStyle(.secondary).lineLimit(1).frame(height: 20)
+            Text(loc("progress.counts", p?.succeeded ?? 0, p?.skipped ?? 0, p?.unreached ?? 0, p?.failed ?? 0))
+                .font(.footnote).foregroundStyle(.secondary).monospacedDigit()
+            if let r = coordinator.estimatedRemaining {
+                Text(loc("progress.remaining", Int(r.rounded(.up)))).font(.footnote).foregroundStyle(.secondary)
             }
-            Section {
-                Button(loc("action.cancelJob"), role: .destructive) { coordinator.cancel() }
-            } footer: { Text(loc("progress.foregroundNote")) }
+            Spacer()
+            Button(loc("action.cancelJob"), role: .destructive) { coordinator.cancel() }
+            Text(loc("progress.foregroundNote")).font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                .padding(.horizontal, 24).padding(.bottom, 8)
         }
+        .frame(maxWidth: .infinity)
     }
 
     private func stageName(_ s: ItemState) -> String {
@@ -76,7 +71,6 @@ private struct ProgressContent: View {
         default: s.localizedName
         }
     }
-    private func counter(_ t: String, _ n: Int) -> some View { LabeledContent(t) { Text("\(n)").monospacedDigit() } }
 }
 
 struct ResultContent: View {
@@ -92,20 +86,23 @@ struct ResultContent: View {
                 Section { Label(loc("result.interrupted"), systemImage: "pause.circle").foregroundStyle(.orange)
                     Button(loc("action.resume")) { coordinator.resume(job) } }
             }
-            Section(loc("result.summary")) {
-                row(loc("count.succeeded"), t.succeeded); row(loc("count.unreached"), t.unreached)
-                row(loc("count.failed"), t.failed); row(loc("count.skipped"), t.skipped); row(loc("count.cancelled"), t.cancelled)
-            }
             Section {
-                LabeledContent(loc("result.original")) { Text(bytesText(t.originalBytes)) }
-                LabeledContent(loc("result.output")) { Text(bytesText(t.outputBytes)) }
-                LabeledContent(loc("result.potential")) { Text(bytesText(t.potentialSavings)).bold() }
-            } header: { Text(loc("result.measured")) } footer: {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(t.succeeded > 0 ? loc("result.headline", t.succeeded) : loc("result.headlineNone")).font(.title3.weight(.semibold))
+                    if t.succeeded > 0 {
+                        Text("\(bytesText(t.originalBytes)) → \(bytesText(t.outputBytes))").monospacedDigit()
+                        Text(loc("result.saved", bytesText(t.potentialSavings))).foregroundStyle(.green).bold()
+                    }
+                    if t.skipped + t.unreached + t.failed > 0 {
+                        Text(loc("result.others", t.skipped, t.unreached, t.failed)).font(.footnote).foregroundStyle(.secondary)
+                    }
+                }
+            } footer: {
                 // 原本が残る限り端末容量は減っていない
-                Text(allDeleted ? loc("result.deletedNote") : loc("result.originalsKeptNote"))
+                if t.succeeded > 0 { Text(allDeleted ? loc("result.deletedNote") : loc("result.originalsKeptNote")) }
             }
             if !job.results.isEmpty {
-                Section(loc("result.items")) {
+                Section {
                     ForEach(job.results) { r in ResultRow(r: r, asset: coordinator.assetsByID[r.originalID], settings: job.settings) }
                 }
             }
@@ -123,7 +120,7 @@ struct ResultContent: View {
                     }
                     .disabled(eligible.isEmpty || coordinator.isDeleting)
                 }
-            } footer: { Text(job.settings.saveToLibrary ? loc("result.deleteNote") : loc("result.shareOnlyNote")) }
+            } footer: { if !job.settings.saveToLibrary { Text(loc("result.shareOnlyNote")) } }
         }
         .task(id: job.results.map(\.deletion.rawValue).joined()) { eligible = await coordinator.eligibleDeletionIDs(for: job) }
         .alert(loc("delete.confirmTitle", eligible.count), isPresented: $confirmDelete) {
@@ -136,7 +133,6 @@ struct ResultContent: View {
         let saved = job.results.filter { $0.state.hasSavedCopy }
         return !saved.isEmpty && saved.allSatisfy { $0.deletion == .deleted }
     }
-    private func row(_ k: String, _ n: Int) -> some View { LabeledContent(k) { Text("\(n)").monospacedDigit() } }
 }
 
 struct ResultRow: View {
@@ -151,23 +147,24 @@ struct ResultRow: View {
     }
 
     private var content: some View {
-        VStack(alignment: .leading, spacing: 2) {
-            HStack {
-                Image(systemName: icon).foregroundStyle(color).accessibilityHidden(true)
-                Text(r.kind == .video ? loc("type.videos") : loc("type.photos"))
-                Spacer()
-                Text(r.state.localizedName).font(.footnote).foregroundStyle(color)
+        HStack(spacing: 10) {
+            ThumbnailView(id: r.originalID, side: 44).clipShape(RoundedRectangle(cornerRadius: 6))
+            VStack(alignment: .leading, spacing: 2) {
+                if r.originalBytes != nil || r.outputBytes != nil {
+                    Text("\(bytesText(r.originalBytes)) → \(bytesText(r.outputBytes))").monospacedDigit()
+                } else { Text(r.kind == .video ? loc("type.videos") : loc("type.photos")) }
+                if r.state != .succeeded {
+                    Text(r.errorCode.map { $0.localizedName } ?? r.state.localizedName).font(.caption).foregroundStyle(.secondary)
+                }
+                if r.needsManualReview { Text(loc("result.manualReview")).font(.caption).foregroundStyle(.orange) }
+                else if r.state == .targetUnreachable { Text(loc("result.unreachedHint")).font(.caption).foregroundStyle(.secondary) }
+                if r.preservation?.hdrDropped == true { Label(loc("hdr.dropped"), systemImage: "sun.max").font(.caption2).foregroundStyle(.orange) }
+                if r.deletion == .deleted || r.deletion == .failed || r.deletion == .denied {
+                    Text(r.deletion.localizedName).font(.caption2).foregroundStyle(.secondary)
+                }
             }
-            if let e = r.errorCode, r.state != .succeeded { Text(e.localizedName).font(.caption).foregroundStyle(.secondary) }
-            if r.needsManualReview { Text(loc("result.manualReview")).font(.caption).foregroundStyle(.orange) }
-            if r.state == .targetUnreachable { Text(loc("result.unreachedHint")).font(.caption).foregroundStyle(.secondary) }
-            if r.originalBytes != nil || r.outputBytes != nil {
-                Text("\(bytesText(r.originalBytes)) → \(bytesText(r.outputBytes))").font(.caption).monospacedDigit().foregroundStyle(.secondary)
-            }
-            if let d = r.appliedDescription { Text(d).font(.caption2).foregroundStyle(.secondary) }
-            if r.preservation?.hdrDropped == true { Label(loc("hdr.dropped"), systemImage: "sun.max").font(.caption2).foregroundStyle(.orange) }
-            if r.outputFile != nil { Label(loc("result.shareOnlyItem"), systemImage: "square.and.arrow.up").font(.caption2).foregroundStyle(.secondary) }
-            if r.deletion != .notRequested { Text(loc("result.original") + ": " + r.deletion.localizedName).font(.caption2).foregroundStyle(.secondary) }
+            Spacer(minLength: 0)
+            Image(systemName: icon).foregroundStyle(color).accessibilityHidden(true)
         }
         .accessibilityElement(children: .combine)
     }

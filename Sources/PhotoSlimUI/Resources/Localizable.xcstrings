@@ -87,6 +87,23 @@
         }
       }
     },
+    "action.compress": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "圧縮"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compress"
+          }
+        }
+      }
+    },
     "action.deleteOriginals": {
       "extractionState": "manual",
       "localizations": {
@@ -138,40 +155,6 @@
         }
       }
     },
-    "action.processAll": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "対象をすべて処理（%lld件）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Process all (%lld)"
-          }
-        }
-      }
-    },
-    "action.processSelected": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択した項目を処理（%lld件）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Process selected (%lld)"
-          }
-        }
-      }
-    },
     "action.resume": {
       "extractionState": "manual",
       "localizations": {
@@ -202,23 +185,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Retry failed / unreached items"
-          }
-        }
-      }
-    },
-    "action.scopeNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "現在のフィルター・アルバムに一致するアクセス可能な項目のみが対象です"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Only accessible items matching the current filter/album are included"
           }
         }
       }
@@ -406,23 +372,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Restricted"
-          }
-        }
-      }
-    },
-    "common.footer": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "位置情報・撮影日時を保持しない場合、新しい項目からそれらを除去します（保存日時はシステムが付与します）。iCloud取得を許可すると原本をAppleのサービスからダウンロードします。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "If you turn these off, location/date are removed from the new item (the system still assigns a save date). Allowing iCloud downloads fetches originals from Apple's service."
           }
         }
       }
@@ -903,91 +852,6 @@
         }
       }
     },
-    "count.cancelled": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キャンセル"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancelled"
-          }
-        }
-      }
-    },
-    "count.failed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失敗"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Failed"
-          }
-        }
-      }
-    },
-    "count.skipped": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "スキップ"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skipped"
-          }
-        }
-      }
-    },
-    "count.succeeded": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "成功"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Succeeded"
-          }
-        }
-      }
-    },
-    "count.unreached": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未達"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unreached"
-          }
-        }
-      }
-    },
     "delete.confirmMessage": {
       "extractionState": "manual",
       "localizations": {
@@ -1226,23 +1090,6 @@
         }
       }
     },
-    "detail.excluded": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理対象外"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not processed"
-          }
-        }
-      }
-    },
     "detail.format": {
       "extractionState": "manual",
       "localizations": {
@@ -1294,19 +1141,19 @@
         }
       }
     },
-    "detail.kind": {
+    "detail.infoButton": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "種別"
+            "value": "情報"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kind"
+            "value": "Info"
           }
         }
       }
@@ -1426,6 +1273,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Details"
+          }
+        }
+      }
+    },
+    "detail.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "端末内に表示できるデータがありません（iCloudのみ）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not available on this device (iCloud only)"
           }
         }
       }
@@ -2535,23 +2399,6 @@
         }
       }
     },
-    "method.footer": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すでに指定容量以下の項目は、形式変換が必要でない限りスキップします。容量削減を目的とした処理で元より大きくなった場合は保存しません。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Items already within the limit are skipped unless a format conversion is needed. If a size-reducing result is not smaller than the original, it is not saved."
-          }
-        }
-      }
-    },
     "mode.auto": {
       "extractionState": "manual",
       "localizations": {
@@ -2735,23 +2582,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Photo library access is restricted on this device."
-          }
-        }
-      }
-    },
-    "photo.footer": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量指定は1ファイル当たりの上限です（合計ではありません）。MB=1,000,000バイト。上限を満たせない場合は未達とし保存しません。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The size limit applies per file, not in total. MB = 1,000,000 bytes. If the limit can't be met the item is marked unreached and not saved. Photos with an HDR gain map are output as SDR (turn off to exclude them)."
           }
         }
       }
@@ -3011,23 +2841,6 @@
         }
       }
     },
-    "progress.attempt": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "試行 %lld 回目"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Attempt %lld"
-          }
-        }
-      }
-    },
     "progress.count": {
       "extractionState": "manual",
       "localizations": {
@@ -3045,19 +2858,19 @@
         }
       }
     },
-    "progress.current": {
+    "progress.counts": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "現在の項目"
+            "value": "成功 %lld · スキップ %lld · 未達 %lld · 失敗 %lld"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current item"
+            "value": "Done %lld · Skipped %lld · Unreached %lld · Failed %lld"
           }
         }
       }
@@ -3092,23 +2905,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "About %lld s left"
-          }
-        }
-      }
-    },
-    "progress.stage": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "段階"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stage"
           }
         }
       }
@@ -3181,6 +2977,40 @@
         }
       }
     },
+    "result.headline": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld件を圧縮しました"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld compressed"
+          }
+        }
+      }
+    },
+    "result.headlineNone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "圧縮された項目はありません"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was compressed"
+          }
+        }
+      }
+    },
     "result.interrupted": {
       "extractionState": "manual",
       "localizations": {
@@ -3232,40 +3062,6 @@
         }
       }
     },
-    "result.measured": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "実測容量（保存済みの項目）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Measured sizes (saved items)"
-          }
-        }
-      }
-    },
-    "result.original": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Original"
-          }
-        }
-      }
-    },
     "result.originalsKeptNote": {
       "extractionState": "manual",
       "localizations": {
@@ -3283,53 +3079,36 @@
         }
       }
     },
-    "result.output": {
+    "result.others": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "出力"
+            "value": "スキップ %lld · 未達 %lld · 失敗 %lld"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Skipped %lld · Unreached %lld · Failed %lld"
           }
         }
       }
     },
-    "result.potential": {
+    "result.saved": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "潜在削減量"
+            "value": "%@ 削減"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Potential savings"
-          }
-        }
-      }
-    },
-    "result.shareOnlyItem": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共有用に保持（ライブラリ未保存）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kept for sharing (not saved to library)"
+            "value": "%@ saved"
           }
         }
       }
@@ -3347,23 +3126,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Share only: your library was not changed and originals can't be deleted. Files are kept until you delete the history."
-          }
-        }
-      }
-    },
-    "result.summary": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "件数"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Counts"
           }
         }
       }
@@ -3398,23 +3160,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not meet the limit even at minimum quality. Relax the limit and retry."
-          }
-        }
-      }
-    },
-    "save.noteLibrary": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新しい項目として保存し、元は残します。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saved as new items; originals are kept."
           }
         }
       }
@@ -3521,6 +3266,40 @@
         }
       }
     },
+    "select.count": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld件を選択中"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld selected"
+          }
+        }
+      }
+    },
+    "select.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目を選択してください"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select items"
+          }
+        }
+      }
+    },
     "settings.clearCache": {
       "extractionState": "manual",
       "localizations": {
@@ -3572,40 +3351,6 @@
         }
       }
     },
-    "settings.data": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "データ"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Data"
-          }
-        }
-      }
-    },
-    "settings.dataNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の写真・動画や保存済みの項目には影響しません。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Your photos and saved items are not affected."
-          }
-        }
-      }
-    },
     "settings.keepAwake": {
       "extractionState": "manual",
       "localizations": {
@@ -3619,23 +3364,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keep screen awake while processing"
-          }
-        }
-      }
-    },
-    "settings.keepAwakeNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理中のみ有効です。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Applies only while processing."
           }
         }
       }
@@ -3657,40 +3385,6 @@
         }
       }
     },
-    "settings.languageHeader": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "表示言語"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Display language"
-          }
-        }
-      }
-    },
-    "settings.permission": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "現在の許可"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Current permission"
-          }
-        }
-      }
-    },
     "settings.photosAccess": {
       "extractionState": "manual",
       "localizations": {
@@ -3708,23 +3402,6 @@
         }
       }
     },
-    "settings.privacy": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プライバシー"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Privacy"
-          }
-        }
-      }
-    },
     "sheet.advanced": {
       "extractionState": "manual",
       "localizations": {
@@ -3738,23 +3415,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Advanced"
-          }
-        }
-      }
-    },
-    "sheet.count": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "対象"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Targets"
           }
         }
       }
@@ -3793,104 +3453,19 @@
         }
       }
     },
-    "sheet.estimateNote": {
+    "sheet.excludedShort": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "推定値です。実測値は処理後に結果画面で表示されます。"
+            "value": "対象外 %lld件"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This is an estimate. Measured values appear in the results."
-          }
-        }
-      }
-    },
-    "sheet.excluded": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "対象外 %lld件（理由を表示）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld excluded (reasons)"
-          }
-        }
-      }
-    },
-    "sheet.icloudOff": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloudのみの項目は取得せずスキップします。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Items stored only in iCloud are skipped (not downloaded)."
-          }
-        }
-      }
-    },
-    "sheet.icloudOn": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud上の原本は必要に応じてダウンロードします。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Originals stored only in iCloud will be downloaded as needed."
-          }
-        }
-      }
-    },
-    "sheet.keepOriginals": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の写真・動画は残し、新しい項目として保存します。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Originals are kept; results are saved as new items."
-          }
-        }
-      }
-    },
-    "sheet.quality": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮すると画質が低下します（可逆ではありません）。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compression reduces quality and is not lossless."
+            "value": "%lld excluded"
           }
         }
       }
@@ -3912,19 +3487,19 @@
         }
       }
     },
-    "sheet.summary": {
+    "sheet.target": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "実行前の確認"
+            "value": "対象"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Before you run"
+            "value": "Items"
           }
         }
       }
@@ -4473,87 +4048,36 @@
         }
       }
     },
-    "summary.allMeasured": {
+    "summary.compact": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "容量 計測済み合計 %@"
+            "value": "%lld件 · %@"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measured total %@"
+            "value": "%lld items · %@"
           }
         }
       }
     },
-    "summary.count": {
+    "summary.compactPartial": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アクセス可能 %lld件"
+            "value": "%lld件 · %@以上"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld accessible items"
-          }
-        }
-      }
-    },
-    "summary.filter": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "絞り込み: %@"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filter: %@"
-          }
-        }
-      }
-    },
-    "summary.indexing": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "計測中: 形式を確認しています %lld/%lld"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scanning formats %lld/%lld"
-          }
-        }
-      }
-    },
-    "summary.partial": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量 確認済み %@（%lld件確認済み・%lld件は未計測）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Confirmed %@ (%lld measured, %lld not yet measured)"
+            "value": "%lld items · ≥ %@"
           }
         }
       }
@@ -4758,23 +4282,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Container"
-          }
-        }
-      }
-    },
-    "video.footer": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画は元の解像度・FPSを優先し、目標に届かない場合のみ許可された範囲で下げます。尺の短縮や音声の削除は行いません。再エンコードはアップスケールしません。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Original resolution and frame rate are preferred; they are lowered only within what you allow. Videos are never trimmed and audio is never removed. No upscaling."
           }
         }
       }
