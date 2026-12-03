@@ -29,10 +29,8 @@ private struct RootContent: View {
         TabView(selection: $tab) {
             LibraryView(env: env)
                 .tabItem { Label(loc("tab.library"), systemImage: "photo.on.rectangle") }.tag(0)
-            HistoryView(coordinator: coordinator)
-                .tabItem { Label(loc("tab.history"), systemImage: "clock.arrow.circlepath") }.tag(1)
             SettingsView(defaults: env.defaults)
-                .tabItem { Label(loc("tab.settings"), systemImage: "gearshape") }.tag(2)
+                .tabItem { Label(loc("tab.settings"), systemImage: "gearshape") }.tag(1)
         }
         // 言語を切り替えたら画面全体を作り直して全文言を更新する(タブ位置は保持)
         .id(defaults.language)

@@ -7,6 +7,8 @@ struct LibraryView: View {
     @State private var showSettingsSheet = false
     @State private var pendingTargets: [MediaAsset] = []
     @State private var detailID: String?
+    @AppStorage("gridColumns") private var columns = 3
+    @State private var pinchHandled = false
 
     init(env: AppEnvironment) { _vm = StateObject(wrappedValue: LibraryViewModel(env: env)) }
 
@@ -20,10 +22,12 @@ struct LibraryView: View {
                 }
             }
             .navigationTitle(navTitle)
+            #if os(iOS)
+            .navigationBarTitleDisplayMode(.inline)
+            #endif
             .toolbar { toolbarContent }
             // 選択中は純正どおりタブバーを隠して下部ツールバーを出す
-            .tabBarHidden(vm.isSelecting)
-            .navigationDestination(item: $detailID) { id in
+                        .navigationDestination(item: $detailID) { id in
                 AssetPager(startID: id, vm: vm) { compressOne($0) }
             }
         }
@@ -39,7 +43,7 @@ struct LibraryView: View {
     }
 
     private var navTitle: String {
-        guard vm.isSelecting else { return loc("tab.library") }
+        guard vm.isSelecting else { return "" }   // 通常時は文字を出さない(純正風)
         return vm.selection.isEmpty ? loc("select.title") : loc("select.count", vm.selection.count)
     }
 
@@ -65,9 +69,9 @@ struct LibraryView: View {
     /// 純正の「年/月/日/すべて」のような、下部に浮かぶカプセル型の切替。
     private var typeSwitcher: some View {
         HStack(spacing: 0) {
-            ForEach([(LibraryTypeFilter.photos, "type.photos"), (.videos, "type.videos"), (.all, "type.all")], id: \.0) { t, key in
+            ForEach([(LibraryTypeFilter.photos, loc("type.photos")), (.videos, loc("type.videos")), (.all, loc("type.all"))], id: \.0) { t, title in
                 Button { vm.query.type = t } label: {
-                    Text(loc(key)).font(.subheadline.weight(.semibold))
+                    Text(title).font(.subheadline.weight(.semibold))
                         .padding(.horizontal, 16).padding(.vertical, 8)
                         .foregroundStyle(vm.query.type == t ? Color.primary : Color.secondary)
                         .background { if vm.query.type == t { Capsule().fill(Color.primary.opacity(0.12)) } }
@@ -92,14 +96,18 @@ struct LibraryView: View {
         }.frame(maxWidth: .infinity)
     }
 
-    /// 純正の写真アプリに倣い、1pt間隔の正方形グリッド。件数・容量は末尾に1行で表示(高さ固定で再計測時にずれない)。
+    private static let columnSteps = [1, 2, 3, 4, 5, 7, 9]
+
+    /// 純正の写真アプリに倣い、1pt間隔の正方形グリッド。新しいものが下に積み上がり、最初は最下部を表示する。
+    /// ピンチで列数を変更。件数・容量は末尾に1行(高さ固定)。
     private var grid: some View {
         GeometryReader { geo in
             let spacing: CGFloat = 1
-            let side = floor((geo.size.width - spacing * 2) / 3)
+            let n = Self.columnSteps.contains(columns) ? columns : 3
+            let side = floor((geo.size.width - spacing * CGFloat(n - 1)) / CGFloat(n))
             ScrollView {
-                LazyVGrid(columns: Array(repeating: GridItem(.fixed(side), spacing: spacing), count: 3), spacing: spacing) {
-                    ForEach(vm.visibleIDs, id: \.self) { id in
+                LazyVGrid(columns: Array(repeating: GridItem(.fixed(side), spacing: spacing), count: n), spacing: spacing) {
+                    ForEach(vm.visibleIDs.reversed(), id: \.self) { id in
                         AssetCell(id: id, side: side, asset: vm.asset(id), selecting: vm.isSelecting,
                                   selected: vm.selection.contains(id))
                             .onTapGesture {
@@ -110,7 +118,25 @@ struct LibraryView: View {
                 SummaryFooter(vm: vm)
                 Color.clear.frame(height: 56)   // 浮かぶ切替の分の余白
             }
+            .defaultScrollAnchor(.bottom)
+            .simultaneousGesture(
+                MagnifyGesture()
+                    .onChanged { v in
+                        guard !pinchHandled else { return }
+                        // 広げる=大きく(列が減る)、狭める=小さく(列が増える)
+                        if v.magnification > 1.25 { stepColumns(-1) } else if v.magnification < 0.8 { stepColumns(1) }
+                    }
+                    .onEnded { _ in pinchHandled = false }
+            )
         }
+    }
+
+    private func stepColumns(_ d: Int) {
+        pinchHandled = true
+        let steps = Self.columnSteps
+        let cur = steps.firstIndex(of: columns) ?? 2
+        let next = min(max(cur + d, 0), steps.count - 1)
+        withAnimation(.easeInOut(duration: 0.2)) { columns = steps[next] }
     }
 
     // MARK: ツールバー
@@ -123,14 +149,12 @@ struct LibraryView: View {
                     vm.selection.count == vm.visibleIDs.count ? vm.clearSelection() : vm.selectAllVisible()
                 }
             }
-            ToolbarItem(placement: .confirmationAction) {
+            // 「圧縮」はキャンセルの隣に置く
+            ToolbarItemGroup(placement: .primaryAction) {
+                Button(loc("action.compress")) { compress(Array(vm.selection)) }
+                    .fontWeight(.semibold)
+                    .disabled(vm.selection.isEmpty || env.coordinator.isRunning)
                 Button(loc("action.cancel")) { vm.endSelecting() }
-            }
-            ToolbarItem(placement: .bottomBarCompat) {
-                Button { compress(Array(vm.selection)) } label: {
-                    Label(loc("action.compress"), systemImage: "arrow.down.right.and.arrow.up.left")
-                }
-                .disabled(vm.selection.isEmpty || env.coordinator.isRunning)
             }
         } else {
             ToolbarItem(placement: .primaryAction) {
@@ -149,8 +173,7 @@ struct LibraryView: View {
                 }
             }
             Menu(loc("menu.sort")) {
-                Button { vm.query.sort = .newest } label: { check(loc("sort.newest"), vm.query.sort == .newest) }
-                Button { vm.query.sort = .oldest } label: { check(loc("sort.oldest"), vm.query.sort == .oldest) }
+                Button { vm.query.sort = .newest } label: { check(loc("sort.date"), vm.query.sort == .newest) }
                 Button { vm.query.sort = .size; vm.applyFilters() } label: { check(loc("sort.size"), vm.query.sort == .size) }
             }
             Menu(loc("menu.filter")) {
@@ -219,7 +242,7 @@ private struct AssetCell: View {
             VStack {
                 Spacer(minLength: 0)
                 HStack(alignment: .bottom) {
-                    if let b = asset?.byteSize { Text(ByteUnit.format(b)).font(.system(size: 10, weight: .semibold)).monospacedDigit() }
+                    if side >= 90, let b = asset?.byteSize { Text(ByteUnit.format(b)).font(.system(size: 10, weight: .semibold)).monospacedDigit() }
                     Spacer(minLength: 0)
                     if let d = asset?.duration, asset?.kind == .video {
                         HStack(spacing: 2) { Image(systemName: "video.fill"); Text(durationText(d)).monospacedDigit() }

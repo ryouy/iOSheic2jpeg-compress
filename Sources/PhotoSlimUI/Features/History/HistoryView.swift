@@ -6,6 +6,8 @@ struct HistoryView: View {
     @ObservedObject var coordinator: JobCoordinator
     @State private var jobs: [CompressionJob] = []
     @State private var selected: CompressionJob?
+    var isSheet = false
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         NavigationStack {
@@ -29,6 +31,7 @@ struct HistoryView: View {
                 }
             }
             .navigationTitle(loc("tab.history"))
+            .toolbar { if isSheet { ToolbarItem(placement: .confirmationAction) { Button(loc("action.done")) { dismiss() } } } }
             .navigationDestination(item: $selected) { job in HistoryDetail(job: job, coordinator: coordinator) }
         }
         .task { await reload() }

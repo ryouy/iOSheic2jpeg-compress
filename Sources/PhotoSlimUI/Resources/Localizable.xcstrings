@@ -2773,23 +2773,6 @@
         }
       }
     },
-    "privacy.body": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真・動画の処理は端末内で完結します。アカウント登録、広告、解析、外部サーバーへの送信は一切ありません。iCloud写真から原本を取得する場合のみ、Appleのサービスからダウンロードします。履歴には識別子と結果のみを保存し、画像や位置座標は保存しません。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Everything happens on your device. There are no accounts, ads, analytics or uploads. Originals are downloaded from iCloud only if you allow it. History stores only identifiers and results — never images or coordinates."
-          }
-        }
-      }
-    },
     "progress.count": {
       "extractionState": "manual",
       "localizations": {
@@ -3470,36 +3453,19 @@
         }
       }
     },
-    "sort.newest": {
+    "sort.date": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "新しい順"
+            "value": "日付順（新しいものが下）"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Newest first"
-          }
-        }
-      }
-    },
-    "sort.oldest": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "古い順"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oldest first"
+            "value": "By date (newest at bottom)"
           }
         }
       }
@@ -4078,6 +4044,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Settings"
+          }
+        }
+      }
+    },
+    "type.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
           }
         }
       }

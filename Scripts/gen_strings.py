@@ -108,6 +108,7 @@ T = {
 "progress.counts": ("成功 %lld · スキップ %lld · 未達 %lld · 失敗 %lld", "Done %lld · Skipped %lld · Unreached %lld · Failed %lld"),
 "result.headline": ("%lld件を圧縮しました", "%lld compressed"), "result.headlineNone": ("圧縮された項目はありません", "Nothing was compressed"),
 "result.saved": ("%@ 削減", "%@ saved"), "result.others": ("スキップ %lld · 未達 %lld · 失敗 %lld", "Skipped %lld · Unreached %lld · Failed %lld"),
+"sort.date": ("日付順（新しいものが下）", "By date (newest at bottom)"),
 "select.title": ("項目を選択", "Select Items"), "action.selectAllShort": ("すべて選択", "Select All"), "action.clearSelectionShort": ("選択解除", "Deselect All"),
 "settings.keepAwake": ("処理中は画面をスリープさせない", "Keep screen awake while processing"), "settings.keepAwakeNote": ("処理中のみ有効です。", "Applies only while processing."),
 "settings.privacy": ("プライバシー", "Privacy"),

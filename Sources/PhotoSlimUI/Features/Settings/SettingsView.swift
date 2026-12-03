@@ -6,6 +6,7 @@ struct SettingsView: View {
     @ObservedObject var defaults: DefaultsStore
     @State private var auth: AuthorizationState = .notDetermined
     @State private var confirmClear = false
+    @State private var showHistory = false
 
     var body: some View {
         NavigationStack {
@@ -27,11 +28,17 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    Button { showHistory = true } label: {
+                        HStack { Label(loc("tab.history"), systemImage: "clock.arrow.circlepath"); Spacer()
+                            Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary) }
+                    }
+                    .foregroundStyle(.primary)
                     Button(loc("settings.clearHistory"), role: .destructive) { confirmClear = true }
                     Button(loc("settings.clearCache")) { Task { await env.sizeCache.clear(); env.workspace.removeAll(); env.outputs.removeAll() } }
-                } footer: { Text(loc("privacy.body")) }
+                }
             }
             .navigationTitle(loc("tab.settings"))
+            .sheet(isPresented: $showHistory) { HistoryView(coordinator: env.coordinator, isSheet: true).environmentObject(env) }
             .alert(loc("settings.clearHistoryConfirm"), isPresented: $confirmClear) {
                 Button(loc("settings.clearHistory"), role: .destructive) { Task { await env.store.deleteAll(); env.outputs.removeAll() } }
                 Button(loc("action.cancel"), role: .cancel) {}

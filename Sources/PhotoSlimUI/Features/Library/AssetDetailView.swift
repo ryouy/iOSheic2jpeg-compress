@@ -29,11 +29,10 @@ struct AssetPager: View {
             .viewerChromeHidden(chromeHidden)
             .tabBarHidden(true)
             .toolbar {
-                ToolbarItemGroup(placement: .bottomBarCompat) {
-                    Button { showInfo = true } label: { Label(loc("detail.infoButton"), systemImage: "info.circle") }
-                    Spacer()
-                    Button { onCompress(current) } label: { Label(loc("action.compress"), systemImage: "arrow.down.right.and.arrow.up.left") }
+                ToolbarItemGroup(placement: .primaryAction) {
+                    Button(loc("action.compress")) { onCompress(current) }.fontWeight(.semibold)
                         .disabled(a?.isProcessable == false)
+                    Button { showInfo = true } label: { Label(loc("detail.infoButton"), systemImage: "info.circle") }
                 }
             }
             .sheet(isPresented: $showInfo) { InfoSheet(id: current, vm: vm) }
