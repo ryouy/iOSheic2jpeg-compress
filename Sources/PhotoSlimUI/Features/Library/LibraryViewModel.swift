@@ -161,7 +161,13 @@ final class LibraryViewModel: ObservableObject {
 
     /// 処理対象(選択中 / 選択なし=表示中すべて)。メタデータ未確認は取得して確定させる。
     func targets(all: Bool) async -> [MediaAsset] {
-        let ids = all ? visibleIDs : visibleIDs.filter { selection.contains($0) }
+        await targets(ids: all ? visibleIDs : visibleIDs.filter { selection.contains($0) })
+    }
+
+    /// 指定IDを表示順で返す(メタデータ未確認は取得して確定させる)。
+    func targets(ids requested: [String]) async -> [MediaAsset] {
+        let order = Dictionary(uniqueKeysWithValues: visibleIDs.enumerated().map { ($1, $0) })
+        let ids = requested.sorted { (order[$0] ?? .max) < (order[$1] ?? .max) }
         let missing = ids.filter { assets[$0] == nil }
         if !missing.isEmpty { for a in await env.library.assets(for: missing) { assets[a.localIdentifier] = a } }
         return ids.compactMap { assets[$0] }

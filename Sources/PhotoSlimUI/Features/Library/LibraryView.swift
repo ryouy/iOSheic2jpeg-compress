@@ -19,9 +19,13 @@ struct LibraryView: View {
                 case .authorized, .limited: content
                 }
             }
-            .navigationTitle(loc("tab.library"))
+            .navigationTitle(navTitle)
             .toolbar { toolbarContent }
-            .navigationDestination(item: $detailID) { id in AssetDetailView(id: id, vm: vm) }
+            // 選択中は純正どおりタブバーを隠して下部ツールバーを出す
+            .tabBarHidden(vm.isSelecting)
+            .navigationDestination(item: $detailID) { id in
+                AssetPager(startID: id, vm: vm) { compressOne($0) }
+            }
         }
         .task { await vm.start() }
         .sheet(isPresented: $showSettingsSheet) {
@@ -34,20 +38,47 @@ struct LibraryView: View {
         }
     }
 
+    private var navTitle: String {
+        guard vm.isSelecting else { return loc("tab.library") }
+        return vm.selection.isEmpty ? loc("select.title") : loc("select.count", vm.selection.count)
+    }
+
+    private func compress(_ ids: [String]) {
+        Task {
+            let t = await vm.targets(ids: ids)
+            pendingTargets = t
+            showSettingsSheet = !t.isEmpty
+        }
+    }
+    private func compressOne(_ id: String) { compress([id]) }
+
     // MARK: 本体
 
     private var content: some View {
         VStack(spacing: 0) {
             if vm.authorization == .limited { LimitedBanner() }
-            Picker(loc("library.type"), selection: Binding(get: { vm.query.type }, set: { vm.query.type = $0 })) {
-                Text(loc("type.photos")).tag(LibraryTypeFilter.photos)
-                Text(loc("type.videos")).tag(LibraryTypeFilter.videos)
-                Text(loc("type.all")).tag(LibraryTypeFilter.all)
-            }
-            .pickerStyle(.segmented).padding(.horizontal).padding(.bottom, 6)
             if vm.visibleIDs.isEmpty { emptyState } else { grid }
         }
-        .safeAreaInset(edge: .bottom, spacing: 0) { if vm.isSelecting { selectionBar } }
+        .overlay(alignment: .bottom) { if !vm.isSelecting { typeSwitcher } }
+    }
+
+    /// 純正の「年/月/日/すべて」のような、下部に浮かぶカプセル型の切替。
+    private var typeSwitcher: some View {
+        HStack(spacing: 0) {
+            ForEach([(LibraryTypeFilter.photos, "type.photos"), (.videos, "type.videos"), (.all, "type.all")], id: \.0) { t, key in
+                Button { vm.query.type = t } label: {
+                    Text(loc(key)).font(.subheadline.weight(.semibold))
+                        .padding(.horizontal, 16).padding(.vertical, 8)
+                        .foregroundStyle(vm.query.type == t ? Color.primary : Color.secondary)
+                        .background { if vm.query.type == t { Capsule().fill(Color.primary.opacity(0.12)) } }
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding(4)
+        .background(.regularMaterial, in: Capsule())
+        .shadow(color: .black.opacity(0.12), radius: 8, y: 2)
+        .padding(.bottom, 10)
     }
 
     private var emptyState: some View {
@@ -77,50 +108,35 @@ struct LibraryView: View {
                     }
                 }
                 SummaryFooter(vm: vm)
+                Color.clear.frame(height: 56)   // 浮かぶ切替の分の余白
             }
         }
-    }
-
-    // MARK: 選択バー(選択モード中のみ。何件が対象かを常に表示する)
-
-    private var selectionBar: some View {
-        HStack {
-            Text(vm.selection.isEmpty ? loc("select.none") : loc("select.count", vm.selection.count))
-                .font(.subheadline).foregroundStyle(.secondary).monospacedDigit()
-            Spacer()
-            Button {
-                Task {
-                    // 押した瞬間の選択をそのまま対象にする
-                    pendingTargets = await vm.targets(all: false)
-                    showSettingsSheet = !pendingTargets.isEmpty
-                }
-            } label: { Text(loc("action.compress")).fontWeight(.semibold).padding(.horizontal, 8) }
-            .buttonStyle(.borderedProminent)
-            .disabled(vm.selection.isEmpty || env.coordinator.isRunning)
-        }
-        .padding(.horizontal).padding(.vertical, 10)
-        .background(.bar)
     }
 
     // MARK: ツールバー
 
     @ToolbarContentBuilder
     private var toolbarContent: some ToolbarContent {
-        ToolbarItem(placement: .primaryAction) {
-            Button(vm.isSelecting ? loc("action.done") : loc("action.select")) {
-                vm.isSelecting ? vm.endSelecting() : { vm.isSelecting = true }()
+        if vm.isSelecting {
+            ToolbarItem(placement: .cancellationAction) {
+                Button(vm.selection.count == vm.visibleIDs.count ? loc("action.clearSelectionShort") : loc("action.selectAllShort")) {
+                    vm.selection.count == vm.visibleIDs.count ? vm.clearSelection() : vm.selectAllVisible()
+                }
             }
-            .disabled(!vm.authorization.canRead)
-        }
-        ToolbarItem(placement: .automatic) {
-            if vm.isSelecting {
-                Menu {
-                    Button(loc("action.selectAllVisible", vm.visibleIDs.count)) { vm.selectAllVisible() }
-                    Button(loc("action.clearSelection")) { vm.clearSelection() }
-                } label: { Label(loc("action.selectMenu"), systemImage: "checkmark.circle") }
-            } else {
-                filterMenu
+            ToolbarItem(placement: .confirmationAction) {
+                Button(loc("action.cancel")) { vm.endSelecting() }
             }
+            ToolbarItem(placement: .bottomBarCompat) {
+                Button { compress(Array(vm.selection)) } label: {
+                    Label(loc("action.compress"), systemImage: "arrow.down.right.and.arrow.up.left")
+                }
+                .disabled(vm.selection.isEmpty || env.coordinator.isRunning)
+            }
+        } else {
+            ToolbarItem(placement: .primaryAction) {
+                Button(loc("action.select")) { vm.isSelecting = true }.disabled(!vm.authorization.canRead)
+            }
+            ToolbarItem(placement: .primaryAction) { filterMenu }
         }
     }
 
@@ -157,7 +173,7 @@ struct LibraryView: View {
                 Button(loc("measure.visible")) { vm.measure(ids: vm.visibleIDs) }
             }
         } label: {
-            Label(loc("menu.options"), systemImage: vm.filters.isActive ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease.circle")
+            Label(loc("menu.options"), systemImage: vm.filters.isActive ? "ellipsis.circle.fill" : "ellipsis.circle")
         }
     }
 
@@ -199,7 +215,6 @@ private struct AssetCell: View {
     var body: some View {
         ZStack {
             ThumbnailView(id: id, side: side)
-            if selected { Color.accentColor.opacity(0.25) }
             // 左下: 容量 / 右下: 動画の長さ(純正の写真アプリ風に影付きの文字のみ)
             VStack {
                 Spacer(minLength: 0)
@@ -220,12 +235,12 @@ private struct AssetCell: View {
             }
             if selecting {
                 ZStack {
-                    if selected { Circle().fill(Color.accentColor) }
-                    Image(systemName: selected ? "checkmark.circle.fill" : "circle")
-                        .foregroundStyle(.white)
+                    Circle().fill(selected ? Color.accentColor : Color.black.opacity(0.18))
+                    Circle().strokeBorder(.white, lineWidth: 1.5)
+                    if selected { Image(systemName: "checkmark").font(.system(size: 11, weight: .bold)).foregroundStyle(.white) }
                 }
-                .font(.title3).shadow(radius: 2)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing).padding(6)
+                .frame(width: 22, height: 22).shadow(color: .black.opacity(0.3), radius: 1.5)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing).padding(5)
             }
         }
         .frame(width: side, height: side)

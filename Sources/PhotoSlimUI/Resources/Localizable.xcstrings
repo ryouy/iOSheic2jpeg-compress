@@ -53,19 +53,19 @@
         }
       }
     },
-    "action.clearSelection": {
+    "action.clearSelectionShort": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "選択を解除"
+            "value": "選択解除"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deselect all"
+            "value": "Deselect All"
           }
         }
       }
@@ -206,36 +206,19 @@
         }
       }
     },
-    "action.selectAllVisible": {
+    "action.selectAllShort": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "表示中の%lld件をすべて選択"
+            "value": "すべて選択"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select all %lld shown"
-          }
-        }
-      }
-    },
-    "action.selectMenu": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択メニュー"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Selection"
+            "value": "Select All"
           }
         }
       }
@@ -1260,23 +1243,6 @@
         }
       }
     },
-    "detail.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "詳細"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Details"
-          }
-        }
-      }
-    },
     "detail.unavailable": {
       "extractionState": "manual",
       "localizations": {
@@ -2242,23 +2208,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Checking items…"
-          }
-        }
-      }
-    },
-    "library.type": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "種別"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Type"
           }
         }
       }
@@ -3283,19 +3232,19 @@
         }
       }
     },
-    "select.none": {
+    "select.title": {
       "extractionState": "manual",
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "項目を選択してください"
+            "value": "項目を選択"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select items"
+            "value": "Select Items"
           }
         }
       }
@@ -4129,23 +4078,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Settings"
-          }
-        }
-      }
-    },
-    "type.all": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべて"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All"
           }
         }
       }
