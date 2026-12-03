@@ -8,7 +8,7 @@ struct LibraryView: View {
     @State private var pendingTargets: [MediaAsset] = []
     @State private var detailID: String?
     @AppStorage("gridColumns") private var columns = 3
-    @State private var pinchHandled = false
+    @State private var pinch: CGFloat = 1      // ピンチ中の連続的な拡大率(離すと列数に確定)
 
     init(env: AppEnvironment) { _vm = StateObject(wrappedValue: LibraryViewModel(env: env)) }
 
@@ -63,26 +63,6 @@ struct LibraryView: View {
             if vm.authorization == .limited { LimitedBanner() }
             if vm.visibleIDs.isEmpty { emptyState } else { grid }
         }
-        .overlay(alignment: .bottom) { if !vm.isSelecting { typeSwitcher } }
-    }
-
-    /// 純正の「年/月/日/すべて」のような、下部に浮かぶカプセル型の切替。
-    private var typeSwitcher: some View {
-        HStack(spacing: 0) {
-            ForEach([(LibraryTypeFilter.photos, loc("type.photos")), (.videos, loc("type.videos")), (.all, loc("type.all"))], id: \.0) { t, title in
-                Button { vm.query.type = t } label: {
-                    Text(title).font(.subheadline.weight(.semibold))
-                        .padding(.horizontal, 16).padding(.vertical, 8)
-                        .foregroundStyle(vm.query.type == t ? Color.primary : Color.secondary)
-                        .background { if vm.query.type == t { Capsule().fill(Color.primary.opacity(0.12)) } }
-                }
-                .buttonStyle(.plain)
-            }
-        }
-        .padding(4)
-        .background(.regularMaterial, in: Capsule())
-        .shadow(color: .black.opacity(0.12), radius: 8, y: 2)
-        .padding(.bottom, 10)
     }
 
     private var emptyState: some View {
@@ -115,28 +95,39 @@ struct LibraryView: View {
                             }
                     }
                 }
+                // 純正のようにピンチに合わせてグリッド全体が連続的に拡大縮小し、離すと新しい列数へ切り替わる
+                .scaleEffect(pinch, anchor: .center)
                 SummaryFooter(vm: vm)
-                Color.clear.frame(height: 56)   // 浮かぶ切替の分の余白
             }
             .defaultScrollAnchor(.bottom)
+            .scrollDisabled(pinch != 1)
             .simultaneousGesture(
                 MagnifyGesture()
                     .onChanged { v in
-                        guard !pinchHandled else { return }
-                        // 広げる=大きく(列が減る)、狭める=小さく(列が増える)
-                        if v.magnification > 1.25 { stepColumns(-1) } else if v.magnification < 0.8 { stepColumns(1) }
+                        let atMin = n == Self.columnSteps.first, atMax = n == Self.columnSteps.last
+                        // 端(1列/9列)ではそれ以上広がらないよう抵抗をかける
+                        var m = v.magnification
+                        if (m > 1 && atMin) || (m < 1 && atMax) { m = 1 + (m - 1) * 0.15 }
+                        pinch = min(max(m, 0.5), 2.2)
                     }
-                    .onEnded { _ in pinchHandled = false }
+                    .onEnded { v in
+                        let m = v.magnification
+                        let steps = Int((abs(log(Double(m))) / log(1.4)).rounded(.down))   // 1.4倍ごとに1段階
+                        let d = m > 1 ? -max(steps, m > 1.15 ? 1 : 0) : max(steps, m < 0.87 ? 1 : 0)
+                        withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
+                            pinch = 1
+                            if d != 0 { stepColumns(d) }
+                        }
+                    }
             )
         }
+        .clipped()
     }
 
     private func stepColumns(_ d: Int) {
-        pinchHandled = true
         let steps = Self.columnSteps
         let cur = steps.firstIndex(of: columns) ?? 2
-        let next = min(max(cur + d, 0), steps.count - 1)
-        withAnimation(.easeInOut(duration: 0.2)) { columns = steps[next] }
+        columns = steps[min(max(cur + d, 0), steps.count - 1)]
     }
 
     // MARK: ツールバー
@@ -144,17 +135,20 @@ struct LibraryView: View {
     @ToolbarContentBuilder
     private var toolbarContent: some ToolbarContent {
         if vm.isSelecting {
+            // 上部は短く: 左=全選択のアイコン、右=「圧縮」とキャンセルのアイコン
             ToolbarItem(placement: .cancellationAction) {
-                Button(vm.selection.count == vm.visibleIDs.count ? loc("action.clearSelectionShort") : loc("action.selectAllShort")) {
-                    vm.selection.count == vm.visibleIDs.count ? vm.clearSelection() : vm.selectAllVisible()
+                let all = vm.selection.count == vm.visibleIDs.count
+                Button { all ? vm.clearSelection() : vm.selectAllVisible() } label: {
+                    Image(systemName: all ? "checkmark.circle.fill" : "checkmark.circle")
                 }
+                .accessibilityLabel(all ? loc("action.clearSelectionShort") : loc("action.selectAllShort"))
             }
-            // 「圧縮」はキャンセルの隣に置く
             ToolbarItemGroup(placement: .primaryAction) {
                 Button(loc("action.compress")) { compress(Array(vm.selection)) }
                     .fontWeight(.semibold)
                     .disabled(vm.selection.isEmpty || env.coordinator.isRunning)
-                Button(loc("action.cancel")) { vm.endSelecting() }
+                Button { vm.endSelecting() } label: { Image(systemName: "xmark") }
+                    .accessibilityLabel(loc("action.cancel"))
             }
         } else {
             ToolbarItem(placement: .primaryAction) {
@@ -166,6 +160,11 @@ struct LibraryView: View {
 
     private var filterMenu: some View {
         Menu {
+            Picker(loc("filter.typeMenu"), selection: Binding(get: { vm.query.type }, set: { vm.query.type = $0 })) {
+                Label(loc("type.photos"), systemImage: "photo").tag(LibraryTypeFilter.photos)
+                Label(loc("type.videos"), systemImage: "video").tag(LibraryTypeFilter.videos)
+                Label(loc("type.all"), systemImage: "photo.on.rectangle").tag(LibraryTypeFilter.all)
+            }
             Menu(loc("menu.album")) {
                 Button { vm.query.albumID = nil } label: { check(loc("album.all"), vm.query.albumID == nil) }
                 ForEach(vm.albums) { a in

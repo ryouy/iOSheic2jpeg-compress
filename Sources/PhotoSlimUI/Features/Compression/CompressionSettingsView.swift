@@ -122,7 +122,7 @@ struct BasicSettingsSection: View {
                     ForEach([25.0, 50.0, 75.0], id: \.self) { Text("\(Int($0)) %").tag($0) }
                 }
             case .auto:
-                Text(loc("mode.autoNote")).font(.footnote).foregroundStyle(.secondary)
+                EmptyView()
             case .convertOnly:
                 if hasPhotos {
                     Picker(loc("photo.format"), selection: Binding(get: { s.photo.outputFormat == .heic ? PhotoOutputFormat.heic : .jpeg },
@@ -135,12 +135,15 @@ struct BasicSettingsSection: View {
                         Text("MP4").tag(VideoContainer.mp4); Text("MOV").tag(VideoContainer.mov)
                     }
                 }
-                Text(loc("mode.convertNote")).font(.footnote).foregroundStyle(.secondary)
             }
 
             Toggle(loc("save.toLibrary"), isOn: $s.saveToLibrary)
-        } header: { Text(loc("section.method")) } footer: {
-            if !s.saveToLibrary { Text(loc("save.noteShareOnly")) }
+        } footer: {
+            switch s.unifiedMode {
+            case .auto: Text(loc("mode.autoNote"))
+            case .convertOnly: Text(loc("mode.convertNote"))
+            default: if !s.saveToLibrary { Text(loc("save.noteShareOnly")) }
+            }
         }
     }
 }
@@ -245,8 +248,8 @@ struct CompressionSettingsSheet: View {
     var body: some View {
         NavigationStack {
             Form {
-                summarySection
                 BasicSettingsSection(s: $settings, hasPhotos: !photos.isEmpty, hasVideos: !videos.isEmpty)
+                summarySection
                 Section {
                     DisclosureGroup(loc("sheet.advanced"), isExpanded: $showAdvanced) {
                         AdvancedSettingsSections(s: $settings, hasPhotos: !photos.isEmpty, hasVideos: !videos.isEmpty)
@@ -254,10 +257,13 @@ struct CompressionSettingsSheet: View {
                 }
             }
             .navigationTitle(loc("sheet.title"))
+            #if os(iOS)
+            .navigationBarTitleDisplayMode(.inline)
+            #endif
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button(loc("action.cancel")) { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button(loc("sheet.run", targets.count - excluded.count)) { onRun(settings) }
+                    Button(loc("action.compress")) { onRun(settings) }.fontWeight(.semibold)
                         .disabled(targets.count == excluded.count || !isValid)
                 }
             }

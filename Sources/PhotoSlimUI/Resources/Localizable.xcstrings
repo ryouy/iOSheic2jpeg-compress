@@ -365,13 +365,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "iCloudからの原本取得を許可"
+            "value": "iCloudから取得"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow downloading originals from iCloud"
+            "value": "Download from iCloud"
           }
         }
       }
@@ -382,13 +382,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "撮影日時を保持"
+            "value": "撮影日時を残す"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep date taken"
+            "value": "Keep date"
           }
         }
       }
@@ -399,7 +399,7 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "位置情報を保持"
+            "value": "位置情報を残す"
           }
         },
         "en": {
@@ -416,13 +416,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "処理済みの項目をスキップ"
+            "value": "処理済みはスキップ"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skip items already processed"
+            "value": "Skip processed"
           }
         }
       }
@@ -1702,6 +1702,23 @@
         }
       }
     },
+    "filter.typeMenu": {
+      "extractionState": "manual",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show"
+          }
+        }
+      }
+    },
     "filter.unprocessed": {
       "extractionState": "manual",
       "localizations": {
@@ -1725,13 +1742,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "最大30fps"
+            "value": "30fps以下"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Up to 30 fps"
+            "value": "≤ 30 fps"
           }
         }
       }
@@ -1742,13 +1759,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "最大60fps"
+            "value": "60fps以下"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Up to 60 fps"
+            "value": "≤ 60 fps"
           }
         }
       }
@@ -1759,13 +1776,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "元のFPSを優先"
+            "value": "そのまま"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep original"
+            "value": "Original"
           }
         }
       }
@@ -1827,13 +1844,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "HDR写真は処理対象外になります。HDR動画も対象外です。"
+            "value": "HDR写真は対象外です"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "HDR photos are excluded. HDR videos are excluded too."
+            "value": "HDR photos are excluded"
           }
         }
       }
@@ -1844,13 +1861,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "HDR写真はSDRに変換されHDR情報が失われます。HDR動画は対象外です。"
+            "value": "SDRに変換されます"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "HDR photos are converted to SDR and lose HDR information. HDR videos are not processed."
+            "value": "Converted to SDR"
           }
         }
       }
@@ -1861,7 +1878,7 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "HDR写真を処理する"
+            "value": "HDR写真も処理"
           }
         },
         "en": {
@@ -2354,13 +2371,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "画質優先の自動圧縮"
+            "value": "おまかせ"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic (quality first)"
+            "value": "Automatic"
           }
         }
       }
@@ -2371,13 +2388,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "画質を優先して自動で圧縮します。容量は保証せず、元より小さくならない場合は保存しません。"
+            "value": "画質を優先して自動で圧縮します。"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compresses automatically, prioritizing quality. Size isn't guaranteed; results that aren't smaller are not saved."
+            "value": "Compresses automatically, quality first."
           }
         }
       }
@@ -2388,13 +2405,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "画質・解像度は変えず形式だけ変換します（動画は可能なら再エンコードなし）。容量は増える場合があります。"
+            "value": "画質は変えず、形式だけ変換します。"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only the format changes (videos are remuxed without re-encoding when possible). Size may increase."
+            "value": "Changes only the format."
           }
         }
       }
@@ -2411,7 +2428,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert format only"
+            "value": "Convert only"
           }
         }
       }
@@ -2422,13 +2439,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "指定割合を削減"
+            "value": "削減率を指定"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reduce by a percentage"
+            "value": "Reduction"
           }
         }
       }
@@ -2439,13 +2456,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "指定容量以下に圧縮"
+            "value": "容量を指定"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compress to a size"
+            "value": "Target size"
           }
         }
       }
@@ -2456,7 +2473,7 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "処理方法"
+            "value": "方法"
           }
         },
         "en": {
@@ -2541,13 +2558,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "出力形式"
+            "value": "形式"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output format"
+            "value": "Format"
           }
         }
       }
@@ -2558,13 +2575,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "元の形式"
+            "value": "そのまま"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep original"
+            "value": "Keep"
           }
         }
       }
@@ -2592,13 +2609,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "1ファイルの上限容量"
+            "value": "写真の上限"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max size per file"
+            "value": "Photo limit"
           }
         }
       }
@@ -2728,13 +2745,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "高画質（最大2160p）"
+            "value": "高画質"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "High (up to 2160p)"
+            "value": "High"
           }
         }
       }
@@ -2745,13 +2762,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "軽量（最大720p）"
+            "value": "軽量"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Light (up to 720p)"
+            "value": "Light"
           }
         }
       }
@@ -2762,13 +2779,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "標準（最大1080p）"
+            "value": "標準"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard (up to 1080p)"
+            "value": "Standard"
           }
         }
       }
@@ -2864,13 +2881,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "元の解像度を優先"
+            "value": "そのまま"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep original"
+            "value": "Original"
           }
         }
       }
@@ -3102,13 +3119,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ライブラリは変更せず、圧縮後ファイルを共有します（原本削除はできません）。"
+            "value": "保存せず、共有のみ行います。"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Photos library is not changed; share the compressed files (originals can't be deleted)."
+            "value": "Not saved; share only."
           }
         }
       }
@@ -3119,13 +3136,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "写真ライブラリに保存"
+            "value": "ライブラリに保存"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save to Photos library"
+            "value": "Save to library"
           }
         }
       }
@@ -3143,23 +3160,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Common"
-          }
-        }
-      }
-    },
-    "section.method": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理方法"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Method"
           }
         }
       }
@@ -3204,13 +3204,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld件を選択中"
+            "value": "%lld件"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld selected"
+            "value": "%lld"
           }
         }
       }
@@ -3227,7 +3227,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Items"
+            "value": "Select"
           }
         }
       }
@@ -3340,7 +3340,7 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "詳細設定"
+            "value": "詳細"
           }
         },
         "en": {
@@ -3357,13 +3357,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "写真 %lld件 / 動画 %lld件"
+            "value": "写真 %lld ・ 動画 %lld"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld photos / %lld videos"
+            "value": "%lld photos · %lld videos"
           }
         }
       }
@@ -3374,13 +3374,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "推定削減量（写真・容量確認済み分のみ）"
+            "value": "推定削減量"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated savings (photos with known size only)"
+            "value": "Estimated savings"
           }
         }
       }
@@ -3398,23 +3398,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld excluded"
-          }
-        }
-      }
-    },
-    "sheet.run": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理（%lld件）"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Run (%lld)"
           }
         }
       }
@@ -3448,7 +3431,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compression settings"
+            "value": "Settings"
           }
         }
       }
@@ -4139,13 +4122,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "必要なら60fps等を30fpsに下げる"
+            "value": "必要なら30fpsに下げる"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow reducing high frame rates to 30 fps if needed"
+            "value": "Lower to 30 fps if needed"
           }
         }
       }
@@ -4156,13 +4139,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "目標に届かないとき解像度を段階的に下げる"
+            "value": "必要なら解像度を下げる"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lower resolution step by step if needed"
+            "value": "Lower resolution if needed"
           }
         }
       }
@@ -4190,13 +4173,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "コンテナ"
+            "value": "形式"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Container"
+            "value": "Format"
           }
         }
       }
@@ -4224,7 +4207,7 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "音声を維持"
+            "value": "音声を残す"
           }
         },
         "en": {
@@ -4275,13 +4258,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "解像度（上限）"
+            "value": "解像度上限"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolution (max)"
+            "value": "Max resolution"
           }
         }
       }
@@ -4292,13 +4275,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "出力の上限容量"
+            "value": "動画の上限"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max output size"
+            "value": "Video limit"
           }
         }
       }

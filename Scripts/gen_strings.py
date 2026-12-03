@@ -165,6 +165,36 @@ T = {
 "special.hdrPhoto": ("HDR写真は設定により対象外", "HDR photos are excluded by your setting"),
 }
 
+# 処理設定まわりは短く・括弧書きなし(v0.2.3)
+T.update({
+"sheet.title": ("処理設定", "Settings"), "sheet.countValue": ("写真 %lld ・ 動画 %lld", "%lld photos · %lld videos"),
+"sheet.target": ("対象", "Items"), "sheet.excludedShort": ("対象外 %lld件", "%lld excluded"),
+"sheet.estimate": ("推定削減量", "Estimated savings"), "sheet.advanced": ("詳細", "Advanced"),
+"mode.title": ("方法", "Method"), "mode.targetSize": ("容量を指定", "Target size"), "mode.reduction": ("削減率を指定", "Reduction"),
+"mode.auto": ("おまかせ", "Automatic"), "mode.convertOnly": ("形式のみ変換", "Convert only"),
+"mode.autoNote": ("画質を優先して自動で圧縮します。", "Compresses automatically, quality first."),
+"mode.convertNote": ("画質は変えず、形式だけ変換します。", "Changes only the format."),
+"photo.target": ("写真の上限", "Photo limit"), "video.target": ("動画の上限", "Video limit"), "video.reduction": ("削減率", "Reduction"),
+"photo.format": ("形式", "Format"), "photo.format.keep": ("そのまま", "Keep"), "photo.resolution": ("解像度", "Resolution"),
+"res.original": ("そのまま", "Original"), "fps.original": ("そのまま", "Original"),
+"video.resolution": ("解像度上限", "Max resolution"), "video.fps": ("フレームレート", "Frame rate"),
+"video.container": ("形式", "Format"), "video.codec": ("コーデック", "Codec"), "video.preset": ("画質", "Quality"),
+"preset.high": ("高画質", "High"), "preset.standard": ("標準", "Standard"), "preset.light": ("軽量", "Light"), "preset.auto": ("自動", "Auto"),
+"fps.max30": ("30fps以下", "≤ 30 fps"), "fps.max60": ("60fps以下", "≤ 60 fps"),
+"video.autoDownscale": ("必要なら解像度を下げる", "Lower resolution if needed"),
+"video.allowFpsReduction": ("必要なら30fpsに下げる", "Lower to 30 fps if needed"),
+"video.keepAudio": ("音声を残す", "Keep audio"),
+"common.keepLocation": ("位置情報を残す", "Keep location"), "common.keepDate": ("撮影日時を残す", "Keep date"),
+"common.icloud": ("iCloudから取得", "Download from iCloud"), "common.skipProcessed": ("処理済みはスキップ", "Skip processed"),
+"hdr.toggle": ("HDR写真も処理", "Process HDR photos"),
+"hdr.noticeOn": ("SDRに変換されます", "Converted to SDR"), "hdr.noticeOff": ("HDR写真は対象外です", "HDR photos are excluded"),
+"save.toLibrary": ("ライブラリに保存", "Save to library"), "save.noteShareOnly": ("保存せず、共有のみ行います。", "Not saved; share only."),
+"section.method": ("", ""), "section.photo": ("写真", "Photos"), "section.video": ("動画", "Videos"), "section.common": ("共通", "Common"),
+"select.count": ("%lld件", "%lld"), "select.title": ("項目を選択", "Select"),
+"action.selectAllShort": ("すべて選択", "Select All"), "action.clearSelectionShort": ("選択解除", "Deselect All"),
+"filter.typeMenu": ("表示", "Show"),
+})
+
 root = pathlib.Path(__file__).resolve().parent.parent
 src = root / "Sources/PhotoSlimUI"
 used = set()
