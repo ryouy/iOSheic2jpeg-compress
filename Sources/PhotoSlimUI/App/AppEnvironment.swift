@@ -5,6 +5,9 @@ import Photos
 import PhotoSlimCore
 #if canImport(UIKit)
 import UIKit
+#if canImport(PhotosUI)
+import PhotosUI
+#endif
 #endif
 
 /// 既定の圧縮条件(UserDefaultsに保存)。
