@@ -1,1 +1,2 @@
-"NSPhotoLibraryUsageDescription" = "This app needs access to your photo library to list photos and videos, compress or convert them, and save the results as new items. Processing happens on your device; your photos and location are never sent to any server. (Originals are downloaded from iCloud Photos only if you allow it.)";
+"NSPhotoLibraryUsageDescription" = "This app needs access to your photo library to list photos and videos, compress or convert them, and save the results as new items. Processing happens on your device; your photos and location are never sent to any server.";
+"NSPhotoLibraryAddUsageDescription" = "Used to save compressed photos and videos to your photo library as new items.";

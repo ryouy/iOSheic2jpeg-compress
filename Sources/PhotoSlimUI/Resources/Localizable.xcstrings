@@ -1,4324 +1,4398 @@
 {
-  "sourceLanguage": "ja",
-  "version": "1.0",
-  "strings": {
-    "a11y.loading": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "読み込み中"
+  "sourceLanguage" : "ja",
+  "strings" : {
+    "" : {
+
+    },
+    " " : {
+
+    },
+    "%@ → %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ → %2$@"
+          }
+        }
+      }
+    },
+    "%@ × %lld" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ × %2$lld"
+          }
+        }
+      }
+    },
+    "%lld %%" : {
+
+    },
+    "%lld%%" : {
+
+    },
+    "480p" : {
+
+    },
+    "720p" : {
+
+    },
+    "1080p" : {
+
+    },
+    "1600 px" : {
+
+    },
+    "2048 px" : {
+
+    },
+    "a11y.loading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Loading"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み込み中"
           }
         }
       }
     },
-    "action.cancel": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キャンセル"
+    "action.cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancel"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
           }
         }
       }
     },
-    "action.cancelJob": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理を中断"
+    "action.cancelJob" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop processing"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stop processing"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理を中断"
           }
         }
       }
     },
-    "action.clearSelectionShort": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択解除"
+    "action.clearSelectionShort" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deselect All"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deselect All"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択解除"
           }
         }
       }
     },
-    "action.close": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "閉じる"
+    "action.close" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Close"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
           }
         }
       }
     },
-    "action.compress": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮"
+    "action.compress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compress"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compress"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮"
           }
         }
       }
     },
-    "action.deleteOriginals": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目を削除（%lld件）…"
+    "action.deleteOriginals" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete originals (%lld)…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete originals (%lld)…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目を削除（%lld件）…"
           }
         }
       }
     },
-    "action.deleteOriginalsShort": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目を削除"
+    "action.deleteOriginalsShort" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete originals"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete originals"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目を削除"
           }
         }
       }
     },
-    "action.done": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完了"
+    "action.done" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Done"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
           }
         }
       }
     },
-    "action.resume": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再開"
+    "action.resume" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resume"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resume"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再開"
           }
         }
       }
     },
-    "action.retry": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失敗・未達の項目を再試行"
+    "action.retry" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry failed / unreached items"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Retry failed / unreached items"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗・未達の項目を再試行"
           }
         }
       }
     },
-    "action.select": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択"
+    "action.select" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Select"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択"
           }
         }
       }
     },
-    "action.selectAllShort": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべて選択"
+    "action.selectAllShort" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select All"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Select All"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて選択"
           }
         }
       }
     },
-    "action.share": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共有"
+    "action.share" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Share"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
           }
         }
       }
     },
-    "action.shareAll": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮後のファイルを共有…"
+    "action.shareAll" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share compressed files…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Share compressed files…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮後のファイルを共有…"
           }
         }
       }
     },
-    "album.all": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべての項目"
+    "album.all" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All items"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All items"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての項目"
           }
         }
       }
     },
-    "auth.authorized": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべての写真"
+    "auth.authorized" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full access"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Full access"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべての写真"
           }
         }
       }
     },
-    "auth.denied": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拒否"
+    "auth.denied" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denied"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Denied"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拒否"
           }
         }
       }
     },
-    "auth.limited": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一部の写真のみ"
+    "auth.limited" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limited"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Limited"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一部の写真のみ"
           }
         }
       }
     },
-    "auth.notDetermined": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未選択"
+    "auth.notDetermined" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not determined"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not determined"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未選択"
           }
         }
       }
     },
-    "auth.restricted": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "制限あり"
+    "auth.restricted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restricted"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Restricted"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "制限あり"
           }
         }
       }
     },
-    "common.icloud": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloudから取得"
+    "common.icloud" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download from iCloud"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download from iCloud"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloudから取得"
           }
         }
       }
     },
-    "common.keepDate": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "撮影日時を残す"
+    "common.keepDate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep date"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep date"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影日時を残す"
           }
         }
       }
     },
-    "common.keepLocation": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "位置情報を残す"
+    "common.keepLocation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep location"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep location"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報を残す"
           }
         }
       }
     },
-    "common.skipProcessed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理済みはスキップ"
+    "common.skipProcessed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip processed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skip processed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理済みはスキップ"
           }
         }
       }
     },
-    "compare.albums": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アルバム"
+    "compare.albums" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Albums"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Albums"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム"
           }
         }
       }
     },
-    "compare.altitude": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "標高"
+    "compare.altitude" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitude"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Altitude"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標高"
           }
         }
       }
     },
-    "compare.assetDate": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "撮影日時（写真ライブラリ）"
+    "compare.assetDate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date taken (library)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Date taken (library)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影日時（写真ライブラリ）"
           }
         }
       }
     },
-    "compare.assetLocation": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "位置情報（写真ライブラリ）"
+    "compare.assetLocation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location (library)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Location (library)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報（写真ライブラリ）"
           }
         }
       }
     },
-    "compare.audio": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "音声"
+    "compare.audio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Audio"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音声"
           }
         }
       }
     },
-    "compare.camera": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "カメラ・レンズ・露出情報"
+    "compare.camera" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera, lens & exposure"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Camera, lens & exposure"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラ・レンズ・露出情報"
           }
         }
       }
     },
-    "compare.date": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "撮影日時（ファイル）"
+    "compare.date" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date taken (file)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Date taken (file)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影日時（ファイル）"
           }
         }
       }
     },
-    "compare.details": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "比較"
+    "compare.details" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comparison"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comparison"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "比較"
           }
         }
       }
     },
-    "compare.favorite": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "お気に入り"
+    "compare.favorite" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorite"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favorite"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お気に入り"
           }
         }
       }
     },
-    "compare.hdr": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR情報"
+    "compare.hdr" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR情報"
           }
         }
       }
     },
-    "compare.icloud": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の原本はiCloudにのみあります。設定でiCloudからの取得を許可すると比較できます。"
+    "compare.icloud" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The original is only in iCloud. Allow iCloud downloads in settings to compare."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The original is only in iCloud. Allow iCloud downloads in settings to compare."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の原本はiCloudにのみあります。設定でiCloudからの取得を許可すると比較できます。"
           }
         }
       }
     },
-    "compare.loading": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ファイルを読み込み中…"
+    "compare.loading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading files…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Loading files…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを読み込み中…"
           }
         }
       }
     },
-    "compare.location": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "位置情報（ファイル）"
+    "compare.location" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location (file)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Location (file)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報（ファイル）"
           }
         }
       }
     },
-    "compare.noOutput": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮後のファイルが見つかりません。"
+    "compare.noOutput" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The processed file could not be found."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The processed file could not be found."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮後のファイルが見つかりません。"
           }
         }
       }
     },
-    "compare.original": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元"
+    "compare.original" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Original"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元"
           }
         }
       }
     },
-    "compare.processed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮後"
+    "compare.processed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Processed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Processed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮後"
           }
         }
       }
     },
-    "compare.readFailed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ファイルを読み込めませんでした。"
+    "compare.readFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not read the files."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Could not read the files."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを読み込めませんでした。"
           }
         }
       }
     },
-    "compare.reduction": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削減率"
+    "compare.reduction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduction"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reduction"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削減率"
           }
         }
       }
     },
-    "compare.reset": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リセット"
+    "compare.reset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reset"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リセット"
           }
         }
       }
     },
-    "compare.timezone": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "タイムゾーン"
+    "compare.timezone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time zone"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Time zone"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タイムゾーン"
           }
         }
       }
     },
-    "compare.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮前後の比較"
+    "compare.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before / After"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Before / After"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮前後の比較"
           }
         }
       }
     },
-    "compare.toggle": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "表示"
+    "compare.toggle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
           }
         }
       }
     },
-    "compare.zoomIn": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "拡大"
+    "compare.zoomIn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom in"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zoom in"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡大"
           }
         }
       }
     },
-    "compare.zoomOut": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "縮小"
+    "compare.zoomOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom out"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zoom out"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "縮小"
           }
         }
       }
     },
-    "delete.confirmMessage": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新しく保存した項目は残ります。iCloud写真を使っている場合、他の端末の元の項目も削除されます。「最近削除した項目」は自動では空にしません。"
+    "delete.confirmMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The newly saved items are kept. With iCloud Photos, the originals are removed on your other devices too. Recently Deleted is not emptied automatically."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The newly saved items are kept. With iCloud Photos, the originals are removed on your other devices too. Recently Deleted is not emptied automatically."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しく保存した項目は残ります。iCloud写真を使っている場合、他の端末の元の項目も削除されます。「最近削除した項目」は自動では空にしません。"
           }
         }
       }
     },
-    "delete.confirmTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件の元の項目を削除しますか？"
+    "delete.confirmTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete %lld originals?"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete %lld originals?"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件の元の項目を削除しますか？"
           }
         }
       }
     },
-    "deletion.deleted": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除済み"
+    "deletion.deleted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleted"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deleted"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除済み"
           }
         }
       }
     },
-    "deletion.denied": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除が拒否されました"
+    "deletion.denied" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete declined"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete declined"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除が拒否されました"
           }
         }
       }
     },
-    "deletion.eligible": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除可能"
+    "deletion.eligible" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eligible"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eligible"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除可能"
           }
         }
       }
     },
-    "deletion.failed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除に失敗"
+    "deletion.failed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除に失敗"
           }
         }
       }
     },
-    "deletion.ineligible": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除対象外"
+    "deletion.ineligible" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not eligible"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not eligible"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除対象外"
           }
         }
       }
     },
-    "deletion.notRequested": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未削除"
+    "deletion.notRequested" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kept"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kept"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未削除"
           }
         }
       }
     },
-    "deletion.requested": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除要求中"
+    "deletion.requested" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete requested"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete requested"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除要求中"
           }
         }
       }
     },
-    "detail.afterFetch": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "原本取得後に判明"
+    "detail.afterFetch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Known after fetching original"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Known after fetching original"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原本取得後に判明"
           }
         }
       }
     },
-    "detail.codec": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コーデック"
+    "detail.codec" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codec"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Codec"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コーデック"
           }
         }
       }
     },
-    "detail.date": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "撮影日時"
+    "detail.date" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date taken"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Date taken"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影日時"
           }
         }
       }
     },
-    "detail.dimensions": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "寸法"
+    "detail.dimensions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimensions"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dimensions"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "寸法"
           }
         }
       }
     },
-    "detail.duration": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "長さ"
+    "detail.duration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duration"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Duration"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "長さ"
           }
         }
       }
     },
-    "detail.format": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "形式"
+    "detail.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Format"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形式"
           }
         }
       }
     },
-    "detail.fps": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "フレームレート"
+    "detail.fps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frame rate"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Frame rate"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フレームレート"
           }
         }
       }
     },
-    "detail.info": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "情報"
+    "detail.info" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Info"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "情報"
           }
         }
       }
     },
-    "detail.infoButton": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "情報"
+    "detail.infoButton" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Info"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "情報"
           }
         }
       }
     },
-    "detail.location": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "位置情報"
+    "detail.location" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Location"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報"
           }
         }
       }
     },
-    "detail.measure": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量を計測"
+    "detail.measure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measure size"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Measure size"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容量を計測"
           }
         }
       }
     },
-    "detail.measureNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "端末内の原本から実測します。iCloudのみの項目はダウンロードしません。"
+    "detail.measureNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measured from the on-device original. iCloud-only items are not downloaded."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Measured from the on-device original. iCloud-only items are not downloaded."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端末内の原本から実測します。iCloudのみの項目はダウンロードしません。"
           }
         }
       }
     },
-    "detail.no": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "なし"
+    "detail.no" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なし"
           }
         }
       }
     },
-    "detail.preview": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プレビュー"
+    "detail.preview" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Preview"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー"
           }
         }
       }
     },
-    "detail.size": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量"
+    "detail.size" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Size"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Size"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容量"
           }
         }
       }
     },
-    "detail.unavailable": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "端末内に表示できるデータがありません（iCloudのみ）"
+    "detail.unavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not available on this device (iCloud only)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not available on this device (iCloud only)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端末内に表示できるデータがありません（iCloudのみ）"
           }
         }
       }
     },
-    "detail.yes": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "あり"
+    "detail.yes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yes"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Yes"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あり"
           }
         }
       }
     },
-    "error.alreadyProcessed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理済みのためスキップ"
+    "error.alreadyProcessed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already processed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Already processed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理済みのためスキップ"
           }
         }
       }
     },
-    "error.alreadySmallEnough": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すでに指定容量以下のため処理不要"
+    "error.alreadySmallEnough" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already within the limit"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Already within the limit"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すでに指定容量以下のため処理不要"
           }
         }
       }
     },
-    "error.cancelled": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キャンセルされました"
+    "error.cancelled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelled"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancelled"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセルされました"
           }
         }
       }
     },
-    "error.deleteFailed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削除に失敗"
+    "error.deleteFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除に失敗"
           }
         }
       }
     },
-    "error.encodeFailed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮に失敗"
+    "error.encodeFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compression failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compression failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮に失敗"
           }
         }
       }
     },
-    "error.fetchFailed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "原本の取得に失敗"
+    "error.fetchFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to fetch original"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Failed to fetch original"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原本の取得に失敗"
           }
         }
       }
     },
-    "error.iCloudNotAllowed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloudのみの項目（取得が許可されていません）"
+    "error.iCloudNotAllowed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-only item (download not allowed)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud-only item (download not allowed)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloudのみの項目（取得が許可されていません）"
           }
         }
       }
     },
-    "error.insufficientStorage": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "空き容量不足"
+    "error.insufficientStorage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough free space"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not enough free space"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空き容量不足"
           }
         }
       }
     },
-    "error.metadataMismatch": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "撮影日時/位置情報の保持を確認できませんでした"
+    "error.metadataMismatch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not confirm date/location were kept"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Could not confirm date/location were kept"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影日時/位置情報の保持を確認できませんでした"
           }
         }
       }
     },
-    "error.networkUnavailable": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "通信エラー（再試行できます）"
+    "error.networkUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Network error (can retry)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Network error (can retry)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通信エラー（再試行できます）"
           }
         }
       }
     },
-    "error.noConversionNeeded": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "変換先が元と同じ形式のため処理不要"
+    "error.noConversionNeeded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already in the target format"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Already in the target format"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換先が元と同じ形式のため処理不要"
           }
         }
       }
     },
-    "error.notSmaller": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結果が元より小さくないため保存しませんでした"
+    "error.notSmaller" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Result was not smaller, so it was not saved"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Result was not smaller, so it was not saved"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果が元より小さくないため保存しませんでした"
           }
         }
       }
     },
-    "error.originalChanged": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理中に元の項目が変更されました"
+    "error.originalChanged" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original changed during processing"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Original changed during processing"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理中に元の項目が変更されました"
           }
         }
       }
     },
-    "error.permissionLost": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真へのアクセス権限が変更されました"
+    "error.permissionLost" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo access changed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photo access changed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真へのアクセス権限が変更されました"
           }
         }
       }
     },
-    "error.saveFailed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存に失敗"
+    "error.saveFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存に失敗"
           }
         }
       }
     },
-    "error.specialAsset": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "特殊素材のため対象外"
+    "error.specialAsset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Special media excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Special media excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "特殊素材のため対象外"
           }
         }
       }
     },
-    "error.targetUnreachable": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指定容量に届きませんでした"
+    "error.targetUnreachable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not reach the size limit"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Could not reach the size limit"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定容量に届きませんでした"
           }
         }
       }
     },
-    "error.thermalStop": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "端末の温度/メモリ状態のため一時停止しました（再開できます）"
+    "error.thermalStop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused because of device temperature/memory (you can resume)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Paused because of device temperature/memory (you can resume)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端末の温度/メモリ状態のため一時停止しました（再開できます）"
           }
         }
       }
     },
-    "error.unknown": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "不明なエラー"
+    "error.unknown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown error"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unknown error"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不明なエラー"
           }
         }
       }
     },
-    "error.unsupportedFormat": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未対応の形式"
+    "error.unsupportedFormat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unsupported format"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unsupported format"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未対応の形式"
           }
         }
       }
     },
-    "error.validationFailed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "出力の検証に失敗"
+    "error.validationFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Output verification failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Output verification failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力の検証に失敗"
           }
         }
       }
     },
-    "filter.minSize": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%.0f MB以上"
+    "filter.minSize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≥ %.0f MB"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "≥ %.0f MB"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%.0f MB以上"
           }
         }
       }
     },
-    "filter.minSizeMenu": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指定容量以上"
+    "filter.minSizeMenu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimum size"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Minimum size"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定容量以上"
           }
         }
       }
     },
-    "filter.none": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指定なし"
+    "filter.none" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "None"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定なし"
           }
         }
       }
     },
-    "filter.reset": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "絞り込みを解除"
+    "filter.reset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear filters"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clear filters"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "絞り込みを解除"
           }
         }
       }
     },
-    "filter.typeMenu": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "表示"
+    "filter.typeMenu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
           }
         }
       }
     },
-    "filter.unprocessed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未処理のみ"
+    "filter.unprocessed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unprocessed only"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unprocessed only"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未処理のみ"
           }
         }
       }
     },
-    "fps.max30": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "30fps以下"
+    "fps.max30" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≤ 30 fps"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "≤ 30 fps"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30fps以下"
           }
         }
       }
     },
-    "fps.max60": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "60fps以下"
+    "fps.max60" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≤ 60 fps"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "≤ 60 fps"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "60fps以下"
           }
         }
       }
     },
-    "fps.original": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "そのまま"
+    "fps.original" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Original"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そのまま"
           }
         }
       }
     },
-    "hdr.dropped": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR情報が失われました（SDR出力）"
+    "H.264" : {
+
+    },
+    "hdr.dropped" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR information lost (SDR output)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR information lost (SDR output)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR情報が失われました（SDR出力）"
           }
         }
       }
     },
-    "hdr.kept": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDRを保持"
+    "hdr.kept" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR kept"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR kept"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDRを保持"
           }
         }
       }
     },
-    "hdr.none": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "なし（元もSDR）"
+    "hdr.none" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None (original is SDR)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "None (original is SDR)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なし（元もSDR）"
           }
         }
       }
     },
-    "hdr.noticeOff": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR写真は対象外です"
+    "hdr.noticeOff" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR photos are excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR photos are excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR写真は対象外です"
           }
         }
       }
     },
-    "hdr.noticeOn": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SDRに変換されます"
+    "hdr.noticeOn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Converted to SDR"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Converted to SDR"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SDRに変換されます"
           }
         }
       }
     },
-    "hdr.toggle": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR写真も処理"
+    "hdr.toggle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Process HDR photos"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Process HDR photos"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR写真も処理"
           }
         }
       }
+    },
+    "HEIC" : {
+
     },
-    "history.conditions": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理条件"
+    "HEVC" : {
+
+    },
+    "history.conditions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditions"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conditions"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理条件"
           }
         }
       }
     },
-    "history.counts": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件中 成功%lld・未達/失敗%lld"
+    "history.counts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items: %lld succeeded, %lld unreached/failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld items: %lld succeeded, %lld unreached/failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件中 成功%lld・未達/失敗%lld"
           }
         }
       }
     },
-    "history.empty": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "履歴はまだありません"
+    "history.empty" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No history yet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No history yet"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴はまだありません"
           }
         }
       }
     },
-    "history.metaCond": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "位置情報保持: %@ / 撮影日時保持: %@"
+    "history.metaCond" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep location: %@ / Keep date: %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep location: %@ / Keep date: %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報保持: %@ / 撮影日時保持: %@"
           }
         }
       }
     },
-    "history.originalsDeleted": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目: %lld件削除済み"
+    "history.originalsDeleted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originals: %lld deleted"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Originals: %lld deleted"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目: %lld件削除済み"
           }
         }
       }
     },
-    "history.originalsKept": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目: 残っています"
+    "history.originalsKept" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originals: kept"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Originals: kept"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目: 残っています"
           }
         }
       }
     },
-    "history.photoCond": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真: %@ / 上限 %@"
+    "history.photoCond" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos: %@ / limit %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photos: %@ / limit %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真: %@ / 上限 %@"
           }
         }
       }
     },
-    "history.savings": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "潜在削減量 %@"
+    "history.savings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Potential savings %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Potential savings %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "潜在削減量 %@"
           }
         }
       }
     },
-    "history.videoCondAuto": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画: 画質優先の自動 / %@"
+    "history.videoCondAuto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos: automatic / %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos: automatic / %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画: 画質優先の自動 / %@"
           }
         }
       }
     },
-    "history.videoCondConvert": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画: 形式変換のみ → %@"
+    "history.videoCondConvert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos: convert only → %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos: convert only → %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画: 形式変換のみ → %@"
           }
         }
       }
     },
-    "history.videoCondPreset": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画: プリセット %@ / %@"
+    "history.videoCondPreset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos: preset %@ / %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos: preset %@ / %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画: プリセット %@ / %@"
           }
         }
       }
     },
-    "history.videoCondReduction": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画: %lld%%削減 / %@"
+    "history.videoCondReduction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos: %lld%% reduction / %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos: %lld%% reduction / %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画: %lld%%削減 / %@"
           }
         }
       }
     },
-    "history.videoCondSize": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画: 容量指定 %@ / %@"
+    "history.videoCondSize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos: target %@ / %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos: target %@ / %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画: 容量指定 %@ / %@"
           }
         }
       }
     },
-    "jobstatus.cancelled": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キャンセル"
+    "jobstatus.cancelled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelled"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancelled"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
           }
         }
       }
     },
-    "jobstatus.completed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "完了"
+    "jobstatus.completed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Completed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
           }
         }
       }
     },
-    "jobstatus.interrupted": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "中断"
+    "jobstatus.interrupted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interrupted"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Interrupted"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中断"
           }
         }
       }
     },
-    "jobstatus.running": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "実行中"
+    "jobstatus.running" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Running"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Running"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行中"
           }
         }
       }
+    },
+    "JPEG" : {
+
+    },
+    "KB" : {
+
     },
-    "language.system": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "端末の設定に従う"
+    "language.system" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Follow device"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Follow device"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端末の設定に従う"
           }
         }
       }
     },
-    "library.empty": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "表示できる項目がありません"
+    "library.empty" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No items to show"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No items to show"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示できる項目がありません"
           }
         }
       }
     },
-    "library.indexing": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "項目を確認中です…"
+    "library.indexing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking items…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Checking items…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "項目を確認中です…"
           }
         }
       }
     },
-    "limited.add": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "追加で選択"
+    "limited.add" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select more"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Select more"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加で選択"
           }
         }
       }
     },
-    "limited.banner": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一部の写真のみアクセスが許可されています。"
+    "limited.banner" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Access is limited to selected photos."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Access is limited to selected photos."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一部の写真のみアクセスが許可されています。"
           }
         }
       }
     },
-    "measure.cancel": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "計測を中止"
+    "MB" : {
+
+    },
+    "measure.cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop measuring"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stop measuring"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "計測を中止"
           }
         }
       }
     },
-    "measure.visible": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "表示中の容量を計測（端末内の原本のみ）"
+    "measure.visible" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measure sizes of shown items (on-device originals)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Measure sizes of shown items (on-device originals)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示中の容量を計測（端末内の原本のみ）"
           }
         }
       }
     },
-    "menu.album": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アルバム"
+    "menu.album" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム"
           }
         }
       }
     },
-    "menu.filter": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "絞り込み"
+    "menu.filter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filter"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "絞り込み"
           }
         }
       }
     },
-    "menu.options": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アルバム・並び替え・絞り込み"
+    "menu.options" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album, sort & filter"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album, sort & filter"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム・並び替え・絞り込み"
           }
         }
       }
     },
-    "menu.sort": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "並び替え"
+    "menu.sort" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "並び替え"
           }
         }
       }
     },
-    "mode.auto": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "おまかせ"
+    "mode.auto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Automatic"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "おまかせ"
           }
         }
       }
     },
-    "mode.autoNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "画質を優先して自動で圧縮します。"
+    "mode.autoNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compresses automatically, quality first."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compresses automatically, quality first."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画質を優先して自動で圧縮します。"
           }
         }
       }
     },
-    "mode.convertNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "画質は変えず、形式だけ変換します。"
+    "mode.convertNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changes only the format."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Changes only the format."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画質は変えず、形式だけ変換します。"
           }
         }
       }
     },
-    "mode.convertOnly": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "形式のみ変換"
+    "mode.convertOnly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convert only"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Convert only"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形式のみ変換"
           }
         }
       }
     },
-    "mode.reduction": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削減率を指定"
+    "mode.reduction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduction"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reduction"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削減率を指定"
           }
         }
       }
     },
-    "mode.targetSize": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量を指定"
+    "mode.targetSize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Target size"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Target size"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容量を指定"
           }
         }
       }
     },
-    "mode.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "方法"
+    "mode.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Method"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Method"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方法"
           }
         }
       }
+    },
+    "MOV" : {
+
     },
-    "permission.denied": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真ライブラリへのアクセスが許可されていません。設定アプリで許可してください。"
+    "MP4" : {
+
+    },
+    "permission.denied" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo library access is not allowed. Please allow it in Settings."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photo library access is not allowed. Please allow it in Settings."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真ライブラリへのアクセスが許可されていません。設定アプリで許可してください。"
           }
         }
       }
     },
-    "permission.openSettings": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "設定を開く"
+    "permission.openSettings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open Settings"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定を開く"
           }
         }
       }
     },
-    "permission.request": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アクセスを許可…"
+    "permission.request" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow access…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Allow access…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセスを許可…"
           }
         }
       }
     },
-    "permission.restricted": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "この端末では写真ライブラリへのアクセスが制限されています。"
+    "permission.restricted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo library access is restricted on this device."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photo library access is restricted on this device."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この端末では写真ライブラリへのアクセスが制限されています。"
           }
         }
       }
     },
-    "photo.format": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "形式"
+    "photo.format" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Format"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形式"
           }
         }
       }
     },
-    "photo.format.keep": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "そのまま"
+    "photo.format.keep" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そのまま"
           }
         }
       }
     },
-    "photo.resolution": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "解像度"
+    "photo.resolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resolution"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resolution"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "解像度"
           }
         }
       }
     },
-    "photo.target": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真の上限"
+    "photo.target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo limit"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photo limit"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真の上限"
           }
         }
       }
+    },
+    "PNG" : {
+
     },
-    "pres.kept": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保持"
+    "pres.kept" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kept"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kept"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持"
           }
         }
       }
     },
-    "pres.lost": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失われました"
+    "pres.lost" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lost"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lost"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失われました"
           }
         }
       }
     },
-    "pres.notPresent": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元になし（付与していません）"
+    "pres.notPresent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not in original (none added)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not in original (none added)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元になし（付与していません）"
           }
         }
       }
     },
-    "pres.removedByUser": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "設定により除去"
+    "pres.removedByUser" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Removed by setting"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Removed by setting"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定により除去"
           }
         }
       }
     },
-    "pres.unverified": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未検証"
+    "pres.unverified" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unverified"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unverified"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未検証"
           }
         }
       }
     },
-    "preset.auto": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自動"
+    "preset.auto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auto"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
           }
         }
       }
     },
-    "preset.custom": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "任意…"
+    "preset.custom" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Custom…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意…"
           }
         }
       }
     },
-    "preset.high": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "高画質"
+    "preset.high" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "High"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高画質"
           }
         }
       }
     },
-    "preset.light": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "軽量"
+    "preset.light" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Light"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "軽量"
           }
         }
       }
     },
-    "preset.standard": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "標準"
+    "preset.standard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Standard"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標準"
           }
         }
       }
     },
-    "progress.count": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld / %lld 件完了"
+    "progress.count" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld of %lld done"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld of %lld done"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld 件完了"
           }
         }
       }
     },
-    "progress.counts": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "成功 %lld · スキップ %lld · 未達 %lld · 失敗 %lld"
+    "progress.counts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done %lld · Skipped %lld · Unreached %lld · Failed %lld"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Done %lld · Skipped %lld · Unreached %lld · Failed %lld"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "成功 %lld · スキップ %lld · 未達 %lld · 失敗 %lld"
           }
         }
       }
     },
-    "progress.foregroundNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理は画面を開いている間に行われます。アプリを離れると安全に中断し、戻ってから再開できます。"
+    "progress.foregroundNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Processing runs while the app is in the foreground. Leaving the app pauses safely; you can resume later."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Processing runs while the app is in the foreground. Leaving the app pauses safely; you can resume later."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理は画面を開いている間に行われます。アプリを離れると安全に中断し、戻ってから再開できます。"
           }
         }
       }
     },
-    "progress.remaining": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "残り約%lld秒"
+    "progress.remaining" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About %lld s left"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "About %lld s left"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "残り約%lld秒"
           }
         }
       }
     },
-    "progress.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理中"
+    "progress.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Processing"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Processing"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理中"
           }
         }
       }
     },
-    "res.original": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "そのまま"
+    "res.original" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Original"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そのまま"
           }
         }
       }
     },
-    "result.deleteNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目は、保存・検証が完了したものだけが削除対象です。削除は写真アプリの確認後に行われ、iCloud同期により他の端末からも削除されます。"
+    "result.deletedNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originals were deleted. Free space may not increase until Recently Deleted is emptied."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Only originals whose copies were saved and verified can be deleted. Photos asks for confirmation, and iCloud sync removes them from other devices too."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目は削除済みです。「最近削除した項目」が空になるまで空き容量は増えない場合があります。"
           }
         }
       }
     },
-    "result.deletedNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目は削除済みです。「最近削除した項目」が空になるまで空き容量は増えない場合があります。"
+    "result.deleteNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only originals whose copies were saved and verified can be deleted. Photos asks for confirmation, and iCloud sync removes them from other devices too."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Originals were deleted. Free space may not increase until Recently Deleted is emptied."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目は、保存・検証が完了したものだけが削除対象です。削除は写真アプリの確認後に行われ、iCloud同期により他の端末からも削除されます。"
           }
         }
       }
     },
-    "result.headline": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件を圧縮しました"
+    "result.headline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld compressed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld compressed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件を圧縮しました"
           }
         }
       }
     },
-    "result.headlineNone": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮された項目はありません"
+    "result.headlineNone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing was compressed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nothing was compressed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮された項目はありません"
           }
         }
       }
     },
-    "result.interrupted": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理が中断されました。完了分は保存されています。"
+    "result.interrupted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Processing was interrupted. Completed items are saved."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Processing was interrupted. Completed items are saved."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理が中断されました。完了分は保存されています。"
           }
         }
       }
     },
-    "result.items": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "項目"
+    "result.items" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Items"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "項目"
           }
         }
       }
     },
-    "result.manualReview": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存結果が不明です。写真アプリで重複がないか確認してください（自動再試行しません）。"
+    "result.manualReview" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The save result is unknown. Check Photos for a duplicate (not retried automatically)."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The save result is unknown. Check Photos for a duplicate (not retried automatically)."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存結果が不明です。写真アプリで重複がないか確認してください（自動再試行しません）。"
           }
         }
       }
     },
-    "result.originalsKeptNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "元の項目が残っている間、端末の空き容量は減っていません。潜在削減量は元の項目を削除して初めて反映されます（「最近削除した項目」からも削除すると空き容量が増えます）。"
+    "result.originalsKeptNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While originals remain, no space has been freed. Potential savings apply only after deleting the originals (and emptying Recently Deleted)."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "While originals remain, no space has been freed. Potential savings apply only after deleting the originals (and emptying Recently Deleted)."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "元の項目が残っている間、端末の空き容量は減っていません。潜在削減量は元の項目を削除して初めて反映されます（「最近削除した項目」からも削除すると空き容量が増えます）。"
           }
         }
       }
     },
-    "result.others": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "スキップ %lld · 未達 %lld · 失敗 %lld"
+    "result.others" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped %lld · Unreached %lld · Failed %lld"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skipped %lld · Unreached %lld · Failed %lld"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ %lld · 未達 %lld · 失敗 %lld"
           }
         }
       }
     },
-    "result.saved": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ 削減"
+    "result.saved" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ saved"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ saved"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 削減"
           }
         }
       }
     },
-    "result.shareOnlyNote": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共有のみ: 写真ライブラリは変更していません。元の項目は削除できません。共有用ファイルは履歴を削除するまで保持されます。"
+    "result.shareOnlyNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share only: your library was not changed and originals can't be deleted. Files are kept until you delete the history."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Share only: your library was not changed and originals can't be deleted. Files are kept until you delete the history."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有のみ: 写真ライブラリは変更していません。元の項目は削除できません。共有用ファイルは履歴を削除するまで保持されます。"
           }
         }
       }
     },
-    "result.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "結果"
+    "result.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Results"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Results"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果"
           }
         }
       }
     },
-    "result.unreachedHint": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "品質の下限でも指定容量に届きませんでした。上限を緩めて再試行できます。"
+    "result.unreachedHint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not meet the limit even at minimum quality. Relax the limit and retry."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Could not meet the limit even at minimum quality. Relax the limit and retry."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "品質の下限でも指定容量に届きませんでした。上限を緩めて再試行できます。"
           }
         }
       }
     },
-    "save.noteShareOnly": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存せず、共有のみ行います。"
+    "save.noteShareOnly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not saved; share only."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not saved; share only."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存せず、共有のみ行います。"
           }
         }
       }
     },
-    "save.toLibrary": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ライブラリに保存"
+    "save.toLibrary" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save to library"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save to library"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリに保存"
           }
         }
       }
     },
-    "section.common": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共通"
+    "section.common" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Common"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Common"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共通"
           }
         }
       }
     },
-    "section.photo": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真"
+    "section.photo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photos"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真"
           }
         }
       }
     },
-    "section.video": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画"
+    "section.video" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画"
           }
         }
       }
     },
-    "select.count": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件"
+    "select.count" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件"
           }
         }
       }
     },
-    "select.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "項目を選択"
+    "select.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Select"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "項目を選択"
           }
         }
       }
     },
-    "settings.clearCache": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量キャッシュと一時ファイルを削除"
+    "settings.clearCache" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear size cache & temp files"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clear size cache & temp files"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容量キャッシュと一時ファイルを削除"
           }
         }
       }
     },
-    "settings.clearHistory": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "履歴を削除"
+    "settings.clearHistory" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete history"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete history"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴を削除"
           }
         }
       }
     },
-    "settings.clearHistoryConfirm": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "履歴をすべて削除しますか？"
+    "settings.clearHistoryConfirm" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete all history?"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete all history?"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴をすべて削除しますか？"
           }
         }
       }
     },
-    "settings.keepAwake": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理中は画面をスリープさせない"
+    "settings.keepAwake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep screen awake while processing"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep screen awake while processing"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理中は画面をスリープさせない"
           }
         }
       }
     },
-    "settings.language": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "言語"
+    "settings.language" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Language"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語"
           }
         }
       }
     },
-    "settings.photosAccess": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真へのアクセス"
+    "settings.photosAccess" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos access"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photos access"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真へのアクセス"
           }
         }
       }
     },
-    "sheet.advanced": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "詳細"
+    "sheet.advanced" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Advanced"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Advanced"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細"
           }
         }
       }
     },
-    "sheet.countValue": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真 %lld ・ 動画 %lld"
+    "sheet.countValue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld photos · %lld videos"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld photos · %lld videos"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真 %lld ・ 動画 %lld"
           }
         }
       }
     },
-    "sheet.estimate": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "推定削減量"
+    "sheet.estimate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estimated savings"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estimated savings"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推定削減量"
           }
         }
       }
     },
-    "sheet.excludedShort": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "対象外 %lld件"
+    "sheet.excludedShort" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対象外 %lld件"
           }
         }
       }
     },
-    "sheet.target": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "対象"
+    "sheet.target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Items"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対象"
           }
         }
       }
     },
-    "sheet.title": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "処理設定"
+    "sheet.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Settings"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "処理設定"
           }
         }
       }
     },
-    "sort.date": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "日付順（新しいものが下）"
+    "sort.date" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "By date (newest at bottom)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "By date (newest at bottom)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日付順（新しいものが下）"
           }
         }
       }
     },
-    "sort.size": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "容量順（未計測は末尾）"
+    "sort.size" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "By size (unmeasured last)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "By size (unmeasured last)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "容量順（未計測は末尾）"
           }
         }
       }
     },
-    "special.animated": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アニメーション画像は対象外"
+    "special.animated" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Animated images are excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Animated images are excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アニメーション画像は対象外"
           }
         }
       }
     },
-    "special.cinematic": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "シネマティック動画は対象外"
+    "special.cinematic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cinematic video is excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cinematic video is excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シネマティック動画は対象外"
           }
         }
       }
     },
-    "special.depthOrHDR": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "深度データ付き（ポートレート等）の写真は対象外"
+    "special.depthOrHDR" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos with depth data (e.g. Portrait) are excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photos with depth data (e.g. Portrait) are excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "深度データ付き（ポートレート等）の写真は対象外"
           }
         }
       }
     },
-    "special.edited": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編集済みの項目は初期版では対象外"
+    "special.edited" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edited items are not supported yet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edited items are not supported yet"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編集済みの項目は初期版では対象外"
           }
         }
       }
     },
-    "special.hdrPhoto": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR写真は設定により対象外"
+    "special.hdrPhoto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR photos are excluded by your setting"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR photos are excluded by your setting"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR写真は設定により対象外"
           }
         }
       }
     },
-    "special.hdrVideo": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR動画は初期版では対象外"
+    "special.hdrVideo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR video is not supported yet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HDR video is not supported yet"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR動画は初期版では対象外"
           }
         }
       }
     },
-    "special.livePhoto": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Live Photoは初期版では対象外"
+    "special.livePhoto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live Photos are not supported yet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Live Photos are not supported yet"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live Photoは初期版では対象外"
           }
         }
       }
     },
-    "special.multiTrack": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "複数の映像/音声トラックを持つ動画は対象外"
+    "special.multiTrack" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos with multiple tracks are excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos with multiple tracks are excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複数の映像/音声トラックを持つ動画は対象外"
           }
         }
       }
     },
-    "special.png": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "透明部分を含むPNGは対象外です（JPEG/HEICにすると透明が失われるため）"
+    "special.png" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG with transparency is excluded (JPEG/HEIC cannot keep transparency)"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "PNG with transparency is excluded (JPEG/HEIC cannot keep transparency)"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明部分を含むPNGは対象外です（JPEG/HEICにすると透明が失われるため）"
           }
         }
       }
     },
-    "special.raw": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RAW/ProRAWは初期版では対象外"
+    "special.raw" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RAW/ProRAW is not supported yet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RAW/ProRAW is not supported yet"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RAW/ProRAWは初期版では対象外"
           }
         }
       }
     },
-    "special.slowMotion": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "スローモーション動画は対象外"
+    "special.slowMotion" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slow-motion video is excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Slow-motion video is excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スローモーション動画は対象外"
           }
         }
       }
     },
-    "special.spatial": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "空間ビデオは対象外"
+    "special.spatial" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spatial video is excluded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spatial video is excluded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空間ビデオは対象外"
           }
         }
       }
     },
-    "special.unknown": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "形式を判別できないため対象外（安全のため）"
+    "special.unknown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format unknown — excluded for safety"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Format unknown — excluded for safety"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形式を判別できないため対象外（安全のため）"
           }
         }
       }
     },
-    "stage.encoding": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮中"
+    "stage.encoding" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compressing"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compressing"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮中"
           }
         }
       }
     },
-    "stage.fetching": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "原本を取得中"
+    "stage.fetching" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetching original"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fetching original"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原本を取得中"
           }
         }
       }
     },
-    "stage.saving": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存中"
+    "stage.saving" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saving"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saving"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存中"
           }
         }
       }
     },
-    "stage.validating": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "検証中"
+    "stage.validating" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifying"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verifying"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検証中"
           }
         }
       }
     },
-    "state.cancelled": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キャンセル"
+    "state.cancelled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelled"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancelled"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
           }
         }
       }
     },
-    "state.encoding": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "圧縮中"
+    "state.encoding" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compressing"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compressing"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "圧縮中"
           }
         }
       }
     },
-    "state.failed": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "失敗"
+    "state.failed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Failed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗"
           }
         }
       }
     },
-    "state.fetching": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "取得中"
+    "state.fetching" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetching"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fetching"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取得中"
           }
         }
       }
     },
-    "state.pending": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "待機中"
+    "state.pending" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pending"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pending"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "待機中"
           }
         }
       }
     },
-    "state.savedUnverified": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存済み・未検証"
+    "state.savedUnverified" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved, unverified"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saved, unverified"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存済み・未検証"
           }
         }
       }
     },
-    "state.saving": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存中"
+    "state.saving" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saving"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saving"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存中"
           }
         }
       }
     },
-    "state.skipped": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "スキップ"
+    "state.skipped" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skipped"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキップ"
           }
         }
       }
     },
-    "state.succeeded": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "成功"
+    "state.succeeded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Succeeded"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Succeeded"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "成功"
           }
         }
       }
     },
-    "state.targetUnreachable": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "未達"
+    "state.targetUnreachable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Target not reached"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Target not reached"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未達"
           }
         }
       }
     },
-    "state.validating": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "検証中"
+    "state.validating" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifying"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verifying"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検証中"
           }
         }
       }
     },
-    "summary.compact": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件 · %@"
+    "summary.compact" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items · %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld items · %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件 · %@"
           }
         }
       }
     },
-    "summary.compactPartial": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld件 · %@以上"
+    "summary.compactPartial" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items · ≥ %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld items · ≥ %@"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld件 · %@以上"
           }
         }
       }
     },
-    "tab.history": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "履歴"
+    "tab.history" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "History"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴"
           }
         }
       }
     },
-    "tab.library": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ライブラリ"
+    "tab.library" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Library"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Library"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリ"
           }
         }
       }
     },
-    "tab.settings": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "設定"
+    "tab.settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Settings"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
           }
         }
       }
     },
-    "type.all": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "すべて"
+    "type.all" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて"
           }
         }
       }
     },
-    "type.photos": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "写真"
+    "type.photos" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photos"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真"
           }
         }
       }
     },
-    "type.videos": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画"
+    "type.videos" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videos"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画"
           }
         }
       }
     },
-    "validation.positive": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "正の数値を入力してください"
+    "validation.positive" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a positive number"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enter a positive number"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正の数値を入力してください"
           }
         }
       }
     },
-    "validation.tooSmall": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "極端に小さい値は品質制約により達成できない場合があります"
+    "validation.tooSmall" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Very small values may be unreachable due to quality limits"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Very small values may be unreachable due to quality limits"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "極端に小さい値は品質制約により達成できない場合があります"
           }
         }
       }
     },
-    "video.allowFpsReduction": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "必要なら30fpsに下げる"
+    "video.allowFpsReduction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lower to 30 fps if needed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lower to 30 fps if needed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "必要なら30fpsに下げる"
           }
         }
       }
     },
-    "video.autoDownscale": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "必要なら解像度を下げる"
+    "video.autoDownscale" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lower resolution if needed"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lower resolution if needed"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "必要なら解像度を下げる"
           }
         }
       }
     },
-    "video.codec": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コーデック"
+    "video.codec" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codec"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Codec"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コーデック"
           }
         }
       }
     },
-    "video.container": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "形式"
+    "video.container" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Format"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "形式"
           }
         }
       }
     },
-    "video.fps": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "フレームレート"
+    "video.fps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frame rate"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Frame rate"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フレームレート"
           }
         }
       }
     },
-    "video.keepAudio": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "音声を残す"
+    "video.keepAudio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep audio"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep audio"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音声を残す"
           }
         }
       }
     },
-    "video.preset": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "画質"
+    "video.preset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quality"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quality"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画質"
           }
         }
       }
     },
-    "video.reduction": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "削減率"
+    "video.reduction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduction"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reduction"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削減率"
           }
         }
       }
     },
-    "video.resolution": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "解像度上限"
+    "video.resolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max resolution"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Max resolution"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "解像度上限"
           }
         }
       }
     },
-    "video.target": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動画の上限"
+    "video.target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video limit"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Video limit"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "動画の上限"
           }
         }
       }
     },
-    "wait.memory.warning": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "メモリ不足のため、回復を待機しています…"
+    "wait.memory.warning" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Low memory; waiting for recovery…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Low memory; waiting for recovery…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メモリ不足のため、回復を待機しています…"
           }
         }
       }
     },
-    "wait.thermal.serious": {
-      "extractionState": "manual",
-      "localizations": {
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "端末の温度が高いため、冷めるまで待機しています…"
+    "wait.thermal.serious" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The device is hot; waiting for it to cool down…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The device is hot; waiting for it to cool down…"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端末の温度が高いため、冷めるまで待機しています…"
           }
         }
       }
     }
-  }
+  },
+  "version" : "1.0"
 }
