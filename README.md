@@ -133,7 +133,7 @@ open PhotoSlim.xcodeproj
 ```
 Sources/PhotoSlimCore/          UI 非依存のロジック
   Domain/                       モデル・方針（PhotoPolicy, DeletionPolicy）
-  Services/PhotoLibrary/        PhotoLibraryProviding(抽象) + PhotoKitLibrary(公開APIのみ)
+  Services/PhotoLibrary/        PhotoLibraryProviding(抽象) + PhotoKitLibrary(公開API中心。容量表示のみ PHAssetResource の KVC "fileSize" を使用)
   Services/ImageProcessing/     容量探索, ImageIO エンコーダ(SDR 復号), メタデータ, 検証
   Services/VideoProcessing/     VideoPlanner, Reader/Writer エンコーダ, パススルー変換, 検証
   Services/Metadata/            日時・座標の比較, MediaFileInfo / ComparisonReport
@@ -148,3 +148,10 @@ Tests/                          Swift Testing（XCTest 非依存）
 ## プライバシー
 
 処理は端末内で完結（iCloud 原本の取得は許可時のみ、Apple のサービスから）。アカウント・広告・解析・外部送信なし。履歴には識別子と結果のみを保存し、画像・座標は保存しない。利用目的文言は `App/Resources/{ja,en}.lproj/InfoPlist.strings`、`PrivacyInfo.xcprivacy` は UserDefaults(CA92.1)・DiskSpace(E174.1) を宣言（提出前に実使用との整合を再確認）。
+
+
+## 追加対応(v0.2.1)
+
+- **言語切替**: 設定タブ →「表示言語」で 端末に従う / 日本語 / English を選択。`LanguageStore` が `<lang>.lproj` を選び、画面全体を再構築する(タブ位置は保持)。macOSの `swift test` では String Catalog が展開されないため、実際の切替表示は **Xcode実機での確認が必要(未検証)**。
+- **グリッドの容量表示**: 以前は手動計測するまで「—」だった。`PHAssetResource` の `fileSize`(非公開キー。KVCで存在確認のうえ読む。ダウンロードなし)を一覧取得時に読むようにした。App Store審査での扱いは未確認。読めない場合は従来どおり「—」＋手動計測。**実機での確認が必要(未検証)**。
+- **PNG対応**: PNGをJPEG(既定)またはHEICへ変換して圧縮できる(常に形式変換を伴う)。透明部分を含むPNGは透明が失われるため対象外(理由を表示)。アルファチャンネルがあっても全画素が不透明なら処理する。ライブラリの絞り込みに PNG を追加。macOSでは合成PNGで検証済み(不透明→JPEG/HEIC、透明→拒否)。テストは89件通過。

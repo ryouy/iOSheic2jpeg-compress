@@ -62,6 +62,31 @@ public struct ImageIOCompressor: ImageCompressing {
         return (nil, aux)
     }
 
+    /// 縮小版を復号して、不透明でない画素が1つでもあるか調べる。
+    static func hasTransparentPixels(_ src: CGImageSource) throws -> Bool {
+        let opts: [CFString: Any] = [
+            kCGImageSourceCreateThumbnailFromImageAlways: true,
+            kCGImageSourceCreateThumbnailWithTransform: true,
+            kCGImageSourceThumbnailMaxPixelSize: 2048,
+            kCGImageSourceShouldCacheImmediately: true,
+        ]
+        guard let img = CGImageSourceCreateThumbnailAtIndex(src, 0, opts as CFDictionary) else {
+            throw PipelineError.encode("decode failed")
+        }
+        let w = img.width, h = img.height
+        guard let ctx = CGContext(data: nil, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w * 4,
+                                  space: CGColorSpaceCreateDeviceRGB(),
+                                  bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue),
+              let base = ctx.data else { throw PipelineError.encode("alpha context") }
+        ctx.clear(CGRect(x: 0, y: 0, width: w, height: h))
+        ctx.draw(img, in: CGRect(x: 0, y: 0, width: w, height: h))
+        let bytes = base.assumingMemoryBound(to: UInt8.self)
+        var i = 3
+        let n = w * h * 4
+        while i < n { if bytes[i] != 255 { return true }; i += 4 }
+        return false
+    }
+
     public func encode(_ r: ImageEncodeRequest) throws -> ImageEncodeOutcome {
         guard let src = CGImageSourceCreateWithURL(r.input as CFURL, nil) else {
             throw PipelineError.encode("cannot open source")
@@ -73,6 +98,10 @@ public struct ImageIOCompressor: ImageCompressing {
               let w = props[kCGImagePropertyPixelWidth] as? Int, let h = props[kCGImagePropertyPixelHeight] as? Int else {
             throw PipelineError.encode("no properties")
         }
+        // 透明部分を含む画像(PNG等)はJPEG/HEICへ変換すると透明が失われるため対象外にする。
+        // アルファチャンネルがあっても全画素が不透明なら(スクリーンショット等)通常どおり処理する。
+        let hasAlphaChannel = (props[kCGImagePropertyHasAlpha] as? Bool) ?? false
+        if hasAlphaChannel, try Self.hasTransparentPixels(src) { throw PipelineError.unsupported(.png) }
         let orient = (props[kCGImagePropertyOrientation] as? Int) ?? 1
         // 向きが90度系なら表示上の長辺は同じ(長辺は入れ替わらない)
         _ = orient
@@ -93,7 +122,8 @@ public struct ImageIOCompressor: ImageCompressing {
             guard let raw = CGImageSourceCreateThumbnailAtIndex(src, 0, opts as CFDictionary) else {
                 throw PipelineError.encode("decode failed")
             }
-            let img = try SDRColor.ensureSDR(raw)
+            var img = try SDRColor.ensureSDR(raw)
+            if hasAlphaChannel { img = try SDRColor.dropAlpha(img) }   // 全画素不透明を確認済み
             cache[edge] = img
             return img
         }
@@ -182,6 +212,23 @@ public enum SDRColor {
         if CGColorSpaceUsesITUR_2100TF(cs) { return true }
         if let name = cs.name as String?, name.contains("2100") { return true }   // PQ / HLG
         return false
+    }
+
+    /// 全画素が不透明と確認済みの画像からアルファチャンネルを除く(JPEG/HEICへ安全に書き出すため)。
+    public static func dropAlpha(_ img: CGImage) throws -> CGImage {
+        switch img.alphaInfo {
+        case .none, .noneSkipFirst, .noneSkipLast: return img
+        default: break
+        }
+        let cs = (img.colorSpace?.model == .rgb ? img.colorSpace : nil) ?? CGColorSpace(name: CGColorSpace.sRGB)!
+        guard let ctx = CGContext(data: nil, width: img.width, height: img.height, bitsPerComponent: 8, bytesPerRow: 0,
+                                  space: cs, bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) else {
+            throw PipelineError.encode("flatten context")
+        }
+        ctx.interpolationQuality = .high
+        ctx.draw(img, in: CGRect(x: 0, y: 0, width: img.width, height: img.height))
+        guard let out = ctx.makeImage() else { throw PipelineError.encode("flatten render") }
+        return out
     }
 
     public static func ensureSDR(_ img: CGImage) throws -> CGImage {

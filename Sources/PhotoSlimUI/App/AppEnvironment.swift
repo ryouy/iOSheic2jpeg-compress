@@ -15,6 +15,9 @@ import PhotosUI
 final class DefaultsStore: ObservableObject {
     private let key = "compressionSettings.v1"
     @Published var settings: CompressionSettings { didSet { save() } }
+    @Published var language: AppLanguage {
+        didSet { UserDefaults.standard.set(language.rawValue, forKey: "appLanguage"); LanguageStore.apply(language) }
+    }
     @Published var keepScreenAwake: Bool { didSet { UserDefaults.standard.set(keepScreenAwake, forKey: "keepScreenAwake") } }
 
     init() {
@@ -22,6 +25,8 @@ final class DefaultsStore: ObservableObject {
             settings = s
         } else { settings = .default }
         keepScreenAwake = UserDefaults.standard.bool(forKey: "keepScreenAwake")
+        language = AppLanguage(rawValue: UserDefaults.standard.string(forKey: "appLanguage") ?? "") ?? .system
+        LanguageStore.apply(language)
     }
     private func save() {
         if let d = try? JSONEncoder().encode(settings) { UserDefaults.standard.set(d, forKey: key) }

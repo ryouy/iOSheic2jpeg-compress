@@ -26,7 +26,7 @@ public enum PhotoPolicy {
         switch settings.outputFormat {
         case .jpeg: .jpeg
         case .heic: .heic
-        case .keepOriginal: src == .heic ? .heic : .jpeg
+        case .keepOriginal: src == .heic ? .heic : .jpeg   // PNGは写真向けのJPEGへ変換
         }
     }
 
@@ -34,7 +34,8 @@ public enum PhotoPolicy {
         if !asset.isProcessable { return .exclude(asset.exclusionReason) }
         guard let src = asset.photoFormat else { return .exclude(nil) }
         let out = outputType(for: src, settings: settings)
-        let converting = (src == .heic) != (out == .heic)
+        // PNGは常に別形式へ変換される。HEIC<->JPEGは形式が変わる場合のみ。
+        let converting = src == .png || (src == .heic) != (out == .heic)
         switch settings.mode {
         case .convertOnly:
             return converting ? .process(out, forced: true) : .skipNoConversion

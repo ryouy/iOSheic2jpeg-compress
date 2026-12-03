@@ -17,6 +17,12 @@ struct SettingsView: View {
                     if auth == .notDetermined { Button(loc("permission.request")) { Task { auth = await env.library.requestAuthorization() } } }
                 } header: { Text(loc("settings.photosAccess")) }
 
+                Section {
+                    Picker(loc("settings.language"), selection: $defaults.language) {
+                        ForEach(AppLanguage.allCases) { Text($0.displayName).tag($0) }
+                    }
+                } header: { Text(loc("settings.languageHeader")) }
+
                 BasicSettingsSection(s: $defaults.settings)
                 Section { DisclosureGroup(loc("sheet.advanced")) { AdvancedSettingsSections(s: $defaults.settings) } }
                 Section { Toggle(loc("settings.keepAwake"), isOn: $defaults.keepScreenAwake) } footer: { Text(loc("settings.keepAwakeNote")) }

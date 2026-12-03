@@ -46,7 +46,7 @@ struct RunnerTests {
 
     @Test func specialAssetsAreExcluded() async throws {   // T11
         var fx = Fixture(); defer { fx.cleanup() }
-        try fx.addPhoto("live", special: [.livePhoto]); try fx.addPhoto("png", format: .png)
+        try fx.addPhoto("live", special: [.livePhoto]); try fx.addPhoto("raw", format: .raw, special: [.raw])
         let (runner, _) = fx.runner()
         let job = await runner.run(job: JobRunner.makeJob(assets: fx.assets, settings: settings()), assets: fx.assets) { _, _ in }
         #expect(job.results.allSatisfy { $0.state == .skipped && $0.errorCode == .specialAsset })

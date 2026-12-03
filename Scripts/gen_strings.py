@@ -100,6 +100,7 @@ T = {
 # 設定
 "settings.photosAccess": ("写真へのアクセス", "Photos access"), "settings.permission": ("現在の許可", "Current permission"),
 "auth.notDetermined": ("未選択", "Not determined"), "auth.denied": ("拒否", "Denied"), "auth.restricted": ("制限あり", "Restricted"), "auth.limited": ("一部の写真のみ", "Limited"), "auth.authorized": ("すべての写真", "Full access"),
+"settings.language": ("言語", "Language"), "settings.languageHeader": ("表示言語", "Display language"), "language.system": ("端末の設定に従う", "Follow device"),
 "settings.keepAwake": ("処理中は画面をスリープさせない", "Keep screen awake while processing"), "settings.keepAwakeNote": ("処理中のみ有効です。", "Applies only while processing."),
 "settings.privacy": ("プライバシー", "Privacy"),
 "privacy.body": ("写真・動画の処理は端末内で完結します。アカウント登録、広告、解析、外部サーバーへの送信は一切ありません。iCloud写真から原本を取得する場合のみ、Appleのサービスからダウンロードします。履歴には識別子と結果のみを保存し、画像や位置座標は保存しません。", "Everything happens on your device. There are no accounts, ads, analytics or uploads. Originals are downloaded from iCloud only if you allow it. History stores only identifiers and results — never images or coordinates."),
@@ -117,7 +118,7 @@ T = {
 "special.depthOrHDR": ("深度データ付き（ポートレート等）の写真は対象外", "Photos with depth data (e.g. Portrait) are excluded"), "special.edited": ("編集済みの項目は初期版では対象外", "Edited items are not supported yet"),
 "special.hdrVideo": ("HDR動画は初期版では対象外", "HDR video is not supported yet"), "special.cinematic": ("シネマティック動画は対象外", "Cinematic video is excluded"), "special.slowMotion": ("スローモーション動画は対象外", "Slow-motion video is excluded"),
 "special.spatial": ("空間ビデオは対象外", "Spatial video is excluded"), "special.multiTrack": ("複数の映像/音声トラックを持つ動画は対象外", "Videos with multiple tracks are excluded"),
-"special.png": ("PNGは初期版では圧縮対象外（透明度保護）", "PNG is not compressed (to protect transparency)"), "special.unknown": ("形式を判別できないため対象外（安全のため）", "Format unknown — excluded for safety"),
+"special.png": ("透明部分を含むPNGは対象外です（JPEG/HEICにすると透明が失われるため）", "PNG with transparency is excluded (JPEG/HEIC cannot keep transparency)"), "special.unknown": ("形式を判別できないため対象外（安全のため）", "Format unknown — excluded for safety"),
 "deletion.notRequested": ("未削除", "Kept"), "deletion.eligible": ("削除可能", "Eligible"), "deletion.requested": ("削除要求中", "Delete requested"), "deletion.deleted": ("削除済み", "Deleted"),
 "deletion.denied": ("削除が拒否されました", "Delete declined"), "deletion.failed": ("削除に失敗", "Delete failed"), "deletion.ineligible": ("削除対象外", "Not eligible"),
 # --- v0.2 追加 ---

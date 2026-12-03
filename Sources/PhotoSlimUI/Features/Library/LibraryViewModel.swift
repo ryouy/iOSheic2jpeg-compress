@@ -1,7 +1,7 @@
 import SwiftUI
 import PhotoSlimCore
 
-enum FormatFilter: String, CaseIterable, Identifiable { case heic, jpeg; var id: String { rawValue } }
+enum FormatFilter: String, CaseIterable, Identifiable { case heic, jpeg, png; var id: String { rawValue } }
 
 struct LibraryFilters: Equatable {
     var formats: Set<FormatFilter> = []
@@ -108,7 +108,7 @@ final class LibraryViewModel: ObservableObject {
                 guard let a = assets[id] else { return false }   // 未確認項目はフィルター中は含めない(確認済みのみ)
                 if !filters.formats.isEmpty {
                     let ok = filters.formats.contains { f in
-                        a.kind == .photo && ((f == .heic && a.photoFormat == .heic) || (f == .jpeg && a.photoFormat == .jpeg))
+                        a.kind == .photo && ((f == .heic && a.photoFormat == .heic) || (f == .jpeg && a.photoFormat == .jpeg) || (f == .png && a.photoFormat == .png))
                     }
                     if !ok { return false }
                 }
@@ -133,6 +133,7 @@ final class LibraryViewModel: ObservableObject {
         var parts: [String] = []
         if filters.formats.contains(.heic) { parts.append("HEIC") }
         if filters.formats.contains(.jpeg) { parts.append("JPEG") }
+        if filters.formats.contains(.png) { parts.append("PNG") }
         if let mb = filters.minSizeMB { parts.append(loc("filter.minSize", mb)) }
         if filters.unprocessedOnly { parts.append(loc("filter.unprocessed")) }
         return parts.joined(separator: " · ")

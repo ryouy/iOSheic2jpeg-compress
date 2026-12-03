@@ -13,7 +13,7 @@ public enum PhotoFormat: String, Codable, Sendable {
 public enum SpecialKind: String, Codable, Sendable, CaseIterable {
     case livePhoto, raw, animated, depthOrHDR, hdrPhoto, edited
     case hdrVideo, cinematic, slowMotion, spatial, multiTrack
-    case png            // PNGは初期版では圧縮対象外
+    case png            // 透明部分を含むPNG(JPEG/HEICへ変換すると透明が失われるため対象外)
     case unknown        // 判定不能 → 安全側(処理・原本削除しない)
 
     public var reasonKey: String { "special.\(rawValue)" }
@@ -60,7 +60,7 @@ public struct MediaAsset: Identifiable, Hashable, Codable, Sendable {
 
     public var exclusionReason: SpecialKind? {
         if let k = specialKinds.sorted(by: { $0.rawValue < $1.rawValue }).first { return k }
-        if kind == .photo, let f = photoFormat, f != .heic, f != .jpeg { return f == .png ? .png : .unknown }
+        if kind == .photo, let f = photoFormat, f != .heic, f != .jpeg, f != .png { return .unknown }
         return nil
     }
 }

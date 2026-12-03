@@ -121,9 +121,12 @@ struct LogicTests {
                                    settings: PhotoSettings(mode: .convertOnly, outputFormat: .jpeg))
         #expect(d == .process(.jpeg, forced: true))
     }
-    @Test func policyExcludesSpecialAndPNG() {   // T11
+    @Test func policyExcludesSpecialButProcessesPNG() {   // T11
         #expect(PhotoPolicy.decide(asset: asset(.jpeg, special: [.livePhoto]), originalBytes: 9, settings: .default) == .exclude(.livePhoto))
-        #expect(PhotoPolicy.decide(asset: asset(.png), originalBytes: 9_000_000, settings: .default) == .exclude(.png))
+        // PNGは対象。常にJPEG(または指定のHEIC)へ変換される
+        #expect(PhotoPolicy.decide(asset: asset(.png), originalBytes: 9_000_000, settings: .default) == .process(.jpeg, forced: true))
+        #expect(PhotoPolicy.decide(asset: asset(.png), originalBytes: 100,
+                                   settings: PhotoSettings(mode: .compressOnly, outputFormat: .heic)) == .process(.heic, forced: true))
     }
     @Test func policyNotSmallerIsNotSaved() {   // T03
         #expect(!PhotoPolicy.shouldSave(outputBytes: 2_000_000, originalBytes: 1_500_000, mode: .compressOnly))

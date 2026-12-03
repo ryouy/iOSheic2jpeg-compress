@@ -140,7 +140,6 @@ public final class PhotoKitLibrary: NSObject, PhotoLibraryProviding, PHPhotoLibr
             if resources.contains(where: { $0.type == .alternatePhoto && (UTType($0.uniformTypeIdentifier)?.conforms(to: .rawImage) ?? false) }) {
                 special.insert(.raw)
             }
-            if format == .png { special.insert(.png) }
         } else {
             if let t = type { container = t.conforms(to: .mpeg4Movie) ? "mp4" : (t.conforms(to: .quickTimeMovie) ? "mov" : t.preferredFilenameExtension) }
             else { special.insert(.unknown) }
@@ -151,10 +150,19 @@ public final class PhotoKitLibrary: NSObject, PhotoLibraryProviding, PHPhotoLibr
         // 位置の有無/ローカル有無(通信なし)。ローカル有無は公開APIでは確定しづらいためリソースの取得を試さず不明(nil)とする。
         return MediaAsset(
             localIdentifier: a.localIdentifier, kind: kind, uti: uti, photoFormat: format, container: container,
-            byteSize: cachedBytes, pixelWidth: a.pixelWidth, pixelHeight: a.pixelHeight,
+            byteSize: cachedBytes ?? original.flatMap(Self.resourceFileSize), pixelWidth: a.pixelWidth, pixelHeight: a.pixelHeight,
             duration: kind == .video ? a.duration : nil, frameRate: nil,
             creationDate: a.creationDate, hasLocation: a.location != nil, isFavorite: a.isFavorite,
             specialKinds: special, modificationDate: a.modificationDate, isLocallyAvailable: nil)
+    }
+
+    /// 原本リソースのファイルサイズ(ダウンロードなし)。公開APIには無いため、広く使われている
+    /// KVCキー "fileSize" を存在確認のうえで読む。取得できなければnil(従来どおり手動計測)。
+    static func resourceFileSize(_ r: PHAssetResource) -> Int64? {
+        guard r.responds(to: NSSelectorFromString("fileSize")) else { return nil }
+        guard let n = r.value(forKey: "fileSize") as? NSNumber else { return nil }
+        let v = n.int64Value
+        return v > 0 ? v : nil
     }
 
     // MARK: サムネイル

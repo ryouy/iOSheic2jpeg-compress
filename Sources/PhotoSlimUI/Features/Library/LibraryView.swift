@@ -149,6 +149,7 @@ struct LibraryView: View {
             Menu(loc("menu.filter")) {
                 Toggle("HEIC", isOn: formatBinding(.heic))
                 Toggle("JPEG", isOn: formatBinding(.jpeg))
+                Toggle("PNG", isOn: formatBinding(.png))
                 Menu(loc("filter.minSizeMenu")) {
                     Button(loc("filter.none")) { vm.filters.minSizeMB = nil }
                     ForEach([1.0, 5.0, 10.0, 50.0, 100.0], id: \.self) { mb in
